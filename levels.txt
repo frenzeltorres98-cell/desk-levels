@@ -1,4 +1,15 @@
 H|2026-11-29T23:45Z|desk Sun Nov 29 5:45 PM
+W|USD/CAD|overlap|
+W|EUR/USD|london,overlap|
+W|USD/JPY|tokyo,overlap|
+W|GBP/USD|overlap,london|
+W|XAU/USD|overlap,london|
+W|AUD/USD|overlap,tokyo|
+W|NZD/USD|tokyo,overlap|
+W|XAG/USD|overlap,london|
+W|GBP/JPY|london,overlap|
+W|AUD/JPY|tokyo,overlap|
+W|EUR/AUD|london,overlap|
 I|USD/CAD|sell|1.427|1.4295|1.4215|LPSY retest|supply|A bounce into 1.4255–1.4280 stalls and a 1H candle closes back down — not within 15 min of a red news event
 I|USD/CAD|buy|1.4135|1.4095|1.423|LPS retest|demand|Only after a deep drop into 1.4100–1.4140 holds and a 1H candle closes back up — small size, it's against the short-term trend
 I|EUR/USD|sell|1.0988|1.1012|1.091|LPSY retest|supply|A bounce into 1.0985–1.1006 stalls and a 1H candle closes back down (this idea is already open from Wednesday)
