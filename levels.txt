@@ -32,7 +32,6 @@ I|AUD/JPY|sell|106.5|106.85|105.6|Upthrust / UTAD|supply|A pop into 106.40–106
 I|AUD/JPY|buy|104.7|104.3|105.7|LPS retest|demand|Only after a deep dip into 104.40–104.80 holds and a 1H candle closes back up — small size, it's the bottom of the box
 I|EUR/AUD|buy|1.6432|1.6397|1.6512|Spring|demand|A dip under 1.6424 snaps back and a 1H candle closes back above 1.6430 (waiting since Friday)
 I|EUR/AUD|sell|1.6385|1.643|1.629|SOW breakdown|none|First a 4H candle closes below 1.6390, then a weak retest from below stalls
-E|2026-11-30T13:30Z|CAD|🇨🇦 Canada GDP (Q3) — about +1.5% annualized expected (previous +3.3%); September −0.1% m/m
 E|2026-12-01T10:00Z|EUR|🇪🇺 Eurozone flash CPI inflation (Nov) — October was 4.0%; a hot number backs an ECB hike
 E|2026-12-01T15:00Z|USD|🇺🇸 US ISM manufacturing (Nov) — forecast ~55.0–55.2 (previous 55.5) + JOLTS job openings (
 E|2026-12-02T00:30Z|AUD|🇦🇺 Australia GDP (Q3) — ~+0.5% q/q nowcast (previous +0.4%)
