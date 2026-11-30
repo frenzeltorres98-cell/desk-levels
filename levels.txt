@@ -1,4 +1,4 @@
-H|2026-11-29T19:53Z|desk Sun Nov 29 1:53 PM
+H|2026-11-29T23:45Z|desk Sun Nov 29 5:45 PM
 I|USD/CAD|sell|1.427|1.4295|1.4215|LPSY retest|supply|A bounce into 1.4255–1.4280 stalls and a 1H candle closes back down — not within 15 min of a red news event
 I|USD/CAD|buy|1.4135|1.4095|1.423|LPS retest|demand|Only after a deep drop into 1.4100–1.4140 holds and a 1H candle closes back up — small size, it's against the short-term trend
 I|EUR/USD|sell|1.0988|1.1012|1.091|LPSY retest|supply|A bounce into 1.0985–1.1006 stalls and a 1H candle closes back down (this idea is already open from Wednesday)
@@ -18,14 +18,16 @@ I|XAG/USD|sell|44.75|45.2|42.7|Upthrust / UTAD|supply|Only if a pop above $44.60
 I|GBP/JPY|sell|209.3|209.75|207.7|Upthrust / UTAD|supply|A pop into 209.0–209.5 fails and a 1H candle closes back below 209.0 (already waiting from Friday)
 I|GBP/JPY|buy|207.3|206.85|208.9|LPS retest|demand|A dip into 207.0–207.5 holds and a 1H candle closes back up — small size
 I|AUD/JPY|sell|106.5|106.85|105.6|Upthrust / UTAD|supply|A pop into 106.40–106.70 fails and a 1H candle closes back below 106.40
+I|AUD/JPY|buy|104.7|104.3|105.7|LPS retest|demand|Only after a deep dip into 104.40–104.80 holds and a 1H candle closes back up — small size, it's the bottom of the box
 I|EUR/AUD|buy|1.6432|1.6397|1.6512|Spring|demand|A dip under 1.6424 snaps back and a 1H candle closes back above 1.6430 (already waiting from Friday)
 I|EUR/AUD|sell|1.6385|1.643|1.629|SOW breakdown|none|First a 4H candle closes below 1.6390, then a weak retest from below stalls
+E|2026-11-30T01:31Z|JPY|🇯🇵 BoJ Governor Ueda speech in Nagoya (time approx., ~10:30 AM Tokyo) — any hint of a Dec
 E|2026-11-30T13:30Z|CAD|🇨🇦 Canada GDP (Q3) — about +2% annualized expected (previous +3.3%)
 E|2026-12-01T10:00Z|EUR|🇪🇺 Eurozone flash CPI inflation (Nov) — October was 4.0%; a hot number backs an ECB hike
-E|2026-12-01T15:00Z|USD|🇺🇸 US ISM manufacturing (Nov) — forecast ~55.0–55.2 (previous 55.5) + JOLTS job openings
+E|2026-12-01T15:00Z|USD|🇺🇸 US ISM manufacturing (Nov) — forecast ~55.0–55.2 (previous 55.5) + JOLTS job openings (
 E|2026-12-02T00:30Z|AUD|🇦🇺 Australia GDP (Q3) — ~+0.5% q/q nowcast (previous +0.4%)
-E|2026-12-03T15:00Z|USD|🇺🇸 US ISM services (Nov) — forecast 54.6 (previous 54.5) · same time: Nvidia CEO Senate
-E|2026-12-04T13:30Z|USD|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages
-E|2026-12-04T13:30Z|XAU|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages
-E|2026-12-04T13:30Z|XAG|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages
-E|2026-12-04T13:30Z|CAD|🇨🇦 Canada jobs report (Nov) — about +20K expected, unemployment 6.7% · same minute as US
+E|2026-12-03T15:00Z|USD|🇺🇸 US ISM services (Nov) — forecast 54.6 (previous 54.5) · same time: Nvidia CEO Senate te
+E|2026-12-04T13:30Z|USD|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
+E|2026-12-04T13:30Z|XAU|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
+E|2026-12-04T13:30Z|XAG|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
+E|2026-12-04T13:30Z|CAD|🇨🇦 Canada jobs report (Nov) — about +20K expected, unemployment 6.7% · same minute as US p
