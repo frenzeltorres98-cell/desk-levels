@@ -1,4 +1,4 @@
-H|2026-11-30T23:55Z|desk Mon Nov 30 5:55 PM
+H|2026-12-01T07:40Z|desk Tue Dec 1 1:40 AM
 W|USD/CAD|overlap|2026-11-30T13:30Z
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -12,12 +12,12 @@ W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
 I|USD/CAD|sell|1.431|1.4345|1.422|LPSY retest|supply|After GDP, a push into 1.4300–1.4335 stalls and a 1H candle closes back down — not within 15 min of the 7:30 AM release
 I|USD/CAD|buy|1.4135|1.4095|1.423|LPS retest|demand|Only after a deep drop into 1.4100–1.4140 holds and a 1H candle closes back up — small size, it's against the short-term trend (waiting since Thursday)
-I|EUR/USD|sell|1.0965|1.0992|1.0908|LPSY retest|supply|A bounce into 1.0960–1.0975 stalls under Friday's 1.0973 high and a 1H candle closes back down — not within 15 min of German or Eurozone CPI
-I|EUR/USD|sell|1.0865|1.0895|1.0803|SOW breakdown|none|First a 4H candle closes below 1.0881, then a weak retest of 1.0870–1.0880 from below stalls (waiting since Sunday)
+I|EUR/USD|sell|1.0932|1.0952|1.0875|LPSY retest|supply|A bounce into 1.0920–1.0940 stalls and a 1H candle closes back down — not within 15 min of Eurozone CPI (4:00 AM) or US ISM (9:00 AM)
+I|EUR/USD|sell|1.0965|1.0992|1.0908|LPSY retest|supply|Only if a bigger bounce reaches 1.0960–1.0975 and stalls under Friday's 1.0973 high, then a 1H candle closes back down (waiting since Monday)
 I|USD/JPY|sell|160.1|160.55|159.05|Upthrust / UTAD|supply|A pop above 160.00 fails and a 1H candle closes back below 160.00 — small size (waiting since Sunday)
 I|USD/JPY|buy|158.8|158.45|159.55|LPS retest|demand|A dip into 158.60–158.90 holds and a 1H candle closes back up (waiting since Wednesday)
-I|GBP/USD|sell|1.3142|1.3178|1.3068|LPSY retest|supply|A bounce into 1.3135–1.3172 stalls and a 1H candle closes back down (waiting since Friday)
-I|GBP/USD|sell|1.3|1.3035|1.2928|SOW breakdown|none|First a 4H candle closes below 1.3010, then a weak retest of 1.3000–1.3010 from below stalls
+I|GBP/USD|sell|1.309|1.3112|1.3045|LPSY retest|supply|A bounce into 1.3078–1.3100 stalls and a 1H candle closes back down — not within 15 min of US ISM (9:00 AM)
+I|GBP/USD|sell|1.3142|1.3178|1.3068|LPSY retest|supply|A bigger bounce into 1.3135–1.3172 stalls and a 1H candle closes back down (waiting since Friday)
 I|XAU/USD|buy|3625|3598|3686|LPS retest|demand|A pullback into $3,600–3,630 holds and a 1H candle closes back up — the test of Friday's breakout
 I|XAU/USD|sell|3745|3772|3660|Upthrust / UTAD|supply|Only if a pop above $3,742 fails and a 1H candle closes back below $3,740 — small size, it's against the bounce
 I|AUD/USD|buy|0.6595|0.6575|0.6638|Spring|demand|A dip under 0.6600 snaps back and a 1H candle closes back above 0.6600 — not within 15 min of Bullock or AU GDP
@@ -27,13 +27,13 @@ I|NZD/USD|buy|0.5395|0.5378|0.543|Spring|demand|Only after a drop into 0.5385–
 I|XAG/USD|buy|42.45|41.95|44.4|LPS retest|demand|A pullback into $42.10–42.65 holds and a 1H candle closes back up — half size, silver swings hard
 I|XAG/USD|sell|44.75|45.2|42.7|Upthrust / UTAD|supply|A second pop into $44.60–45.10 fails and a 1H candle closes back below $44.50 — small size (Friday's idea already filled on Monday's $45.09 pop)
 I|GBP/JPY|sell|209.3|209.75|207.7|Upthrust / UTAD|supply|A pop into 209.0–209.5 fails and a 1H candle closes back below 209.0 (waiting since Friday)
-I|GBP/JPY|buy|207.3|206.85|208.9|LPS retest|demand|A dip into 207.0–207.5 holds and a 1H candle closes back up — small size
+I|GBP/JPY|buy|207.3|206.85|208.9|LPS retest|demand|A dip into 207.0–207.5 holds and a 1H candle closes back up — small size (waiting since Monday)
 I|AUD/JPY|sell|106.5|106.85|105.6|Upthrust / UTAD|supply|A pop into 106.40–106.70 fails and a 1H candle closes back below 106.40 (waiting since Sunday)
 I|AUD/JPY|buy|104.7|104.3|105.7|LPS retest|demand|Only after a deep dip into 104.40–104.80 holds and a 1H candle closes back up — small size, it's the bottom of the box
-I|EUR/AUD|buy|1.6432|1.6397|1.6512|Spring|demand|A dip under 1.6424 snaps back and a 1H candle closes back above 1.6430 (waiting since Friday)
+I|EUR/AUD|buy|1.6432|1.6397|1.6512|Spring|demand|The dip under 1.6424 snaps back and a 1H candle closes back above 1.6430 — not within 15 min of Eurozone CPI (4:00 AM) (waiting since Friday)
 I|EUR/AUD|sell|1.6385|1.643|1.629|SOW breakdown|none|First a 4H candle closes below 1.6390, then a weak retest from below stalls
-E|2026-12-01T10:00Z|EUR|🇪🇺 Eurozone flash CPI inflation (Nov) — October was 4.0%; a hot number backs an ECB hike
-E|2026-12-01T15:00Z|USD|🇺🇸 US ISM manufacturing (Nov) — forecast ~55.0–55.2 (previous 55.5) + JOLTS job openings (
+E|2026-12-01T10:00Z|EUR|🇪🇺 Eurozone flash CPI inflation (Nov) — forecast 3.8% (October 4.0%), core 2.6%; a hot num
+E|2026-12-01T15:00Z|USD|🇺🇸 US ISM manufacturing (Nov) — forecast ~55.0 (previous 55.5) + JOLTS job openings (forec
 E|2026-12-02T00:30Z|AUD|🇦🇺 Australia GDP (Q3) — ~+0.5% q/q nowcast (previous +0.4%)
 E|2026-12-03T15:00Z|USD|🇺🇸 US ISM services (Nov) — forecast 54.6 (previous 54.5) · same time: Nvidia CEO Senate te
 E|2026-12-04T13:30Z|USD|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
