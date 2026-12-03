@@ -32,8 +32,6 @@ I|AUD/JPY|sell|106.6|106.95|105.75|Upthrust / UTAD|supply|A pop toward 106.80–
 I|AUD/JPY|buy|105.55|105.15|106.38|LPS retest|demand|A dip back into 105.35–105.65 holds and a 1H candle closes back up — small size
 I|EUR/AUD|sell|1.6428|1.6475|1.6295|LPSY retest|supply|A bounce into 1.6424–1.6450 stalls under the broken floor and a 1H candle closes back down — not within 15 min of Lagarde (~3:00 AM)
 I|EUR/AUD|buy|1.6275|1.6235|1.638|LPS retest|demand|Only after a deeper drop into 1.6240–1.6282 holds and a 1H candle closes back up — small size (waiting since Wednesday)
-E|2026-12-03T14:00Z|JPY|🇯🇵🇺🇸 Katayama–Bessent online talks on the yen (11 PM Tokyo, per TV Asahi) — a joint statem
-E|2026-12-03T15:00Z|USD|🇺🇸 US ISM services (Nov) — forecast 54.6 (previous 54.5) · same time: Nvidia CEO Senate te
 E|2026-12-04T13:30Z|USD|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
 E|2026-12-04T13:30Z|XAU|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
 E|2026-12-04T13:30Z|XAG|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
