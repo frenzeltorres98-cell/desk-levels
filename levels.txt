@@ -32,7 +32,3 @@ I|AUD/JPY|sell|106.95|107.3|106.12|LPSY retest|supply|A bounce into 106.75–107
 I|AUD/JPY|buy|105.95|105.7|106.7|LPS retest|demand|A dip into 105.80–106.10 holds and a 1H candle closes back up — small size; a yen-intervention drop could bring it here fast, so let the dust settle
 I|EUR/AUD|sell|1.6428|1.6475|1.6295|LPSY retest|supply|A bounce into 1.6424–1.6450 stalls under the broken floor and a 1H candle closes back down — not 7:15–7:45 AM (US payrolls) (waiting since Thursday)
 I|EUR/AUD|buy|1.6275|1.6235|1.638|LPS retest|demand|Only after a deeper drop into 1.6240–1.6282 holds and a 1H candle closes back up — small size
-E|2026-12-04T13:30Z|USD|🇺🇸 US nonfarm payrolls (Nov) — forecast +90–92K (previous +165K; SocGen sees +130K), unemp
-E|2026-12-04T13:30Z|XAU|🇺🇸 US nonfarm payrolls (Nov) — forecast +90–92K (previous +165K; SocGen sees +130K), unemp
-E|2026-12-04T13:30Z|XAG|🇺🇸 US nonfarm payrolls (Nov) — forecast +90–92K (previous +165K; SocGen sees +130K), unemp
-E|2026-12-04T13:30Z|CAD|🇨🇦 Canada jobs report (Nov) — about +19–20K expected (October −4.7K), unemployment 6.6–6.7
