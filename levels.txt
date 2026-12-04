@@ -1,4 +1,4 @@
-H|2026-12-03T23:52Z|desk Thu Dec 3 5:52 PM
+H|2026-12-04T07:39Z|desk Fri Dec 4 1:39 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -12,12 +12,12 @@ W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
 I|USD/CAD|sell|1.431|1.4345|1.422|LPSY retest|supply|A push into 1.4290–1.4335 stalls and a 1H candle closes back down — not within 15 min of US ISM services (9:00 AM) or Friday's jobs reports (7:30 AM)
 I|USD/CAD|buy|1.42|1.417|1.427|LPS retest|demand|A dip into 1.4185–1.4210 holds and a 1H candle closes back up — small size; another oil spike could bring it there (waiting since Tuesday)
-I|EUR/USD|sell|1.0858|1.0878|1.0815|LPSY retest|supply|A bounce into 1.0845–1.0870 stalls under the broken floor and a 1H candle closes back down — not within 15 min of Lagarde (~3:00 AM) or US ISM services (9:00 AM
-I|EUR/USD|sell|1.089|1.0918|1.0818|LPSY retest|supply|Only if a bigger bounce reaches 1.0880–1.0900 and stalls, then a 1H candle closes back down
+I|EUR/USD|sell|1.0842|1.0855|1.0812|LPSY retest|supply|A bounce into 1.0830–1.0848 stalls under Thursday's 1.0846 high and a 1H candle closes back down — not 7:15–7:45 AM (US payrolls)
+I|EUR/USD|sell|1.0868|1.0885|1.0815|LPSY retest|supply|Only if a bigger bounce (e.g. a weak payrolls number) reaches 1.0860–1.0878 and stalls, then a 1H candle closes back down — let the first 30 minutes after payro
 I|USD/JPY|buy|160.3|159.85|161.25|LPS retest|demand|A calm pullback into 160.00–160.40 holds (no 4H close under 160.00) and a 1H candle closes back up — small size; Thursday's fill at this level is still open
 I|USD/JPY|buy|161.6|161.1|162.8|SOS breakout|none|Only after a 4H candle closes above 161.50, then a small 1H dip that holds — small size; Japan may step in near 162–163, so bank some profit early
-I|GBP/USD|sell|1.3015|1.3042|1.2945|LPSY retest|supply|A bounce back into 1.2995–1.3035 stalls under the broken floor and a 1H candle closes back down — not within 15 min of US ISM services (9:00 AM)
-I|GBP/USD|sell|1.3085|1.311|1.3025|LPSY retest|supply|Only if a bigger bounce reaches 1.3078–1.3100 and stalls under Tuesday's 1.3092 high, then a 1H candle closes back down (waiting since Wednesday)
+I|GBP/USD|sell|1.2998|1.3022|1.2945|LPSY retest|supply|A bounce back into 1.2995–1.3035 stalls under Thursday's 1.3018 high and a 1H candle closes back down — not 7:15–7:45 AM (US payrolls)
+I|GBP/USD|sell|1.3082|1.311|1.3|LPSY retest|supply|Only if a weak payrolls number lifts it into 1.3078–1.3100 and it stalls under Tuesday's 1.3092 high, then a 1H candle closes back down
 I|XAU/USD|buy|3695|3668|3756|LPS retest|demand|A calm pullback into $3,677–3,710 holds (no 4H close under $3,677) and a 1H candle closes back up — small size, not within 15 min of US ISM services (9:00 AM) o
 I|XAU/USD|buy|3655|3628|3740|Re-accumulation LPS|demand|Only if strong US data knocks it deeper into $3,640–3,662 and that holds, then a 1H candle closes back up — small size, let the news spike settle first
 I|AUD/USD|sell|0.6655|0.6673|0.6612|LPSY retest|supply|A pop into 0.6640–0.6665 stalls and a 1H candle closes back down — not within 15 min of US payrolls (Fri 7:30 AM)
@@ -26,12 +26,12 @@ I|NZD/USD|sell|0.5414|0.5428|0.5362|LPSY retest|supply|A bounce into 0.5405–0.
 I|NZD/USD|sell|0.544|0.5457|0.5362|Re-distribution LPSY|supply|Only if a bigger bounce reaches 0.5432–0.5450 and stalls, then a 1H candle closes back down
 I|XAG/USD|buy|45.6|44.95|47.6|LPS retest|demand|A calm pullback into $45.10–45.90 holds and a 1H candle closes back up — half size; bank some profit near $46.50–46.70
 I|XAG/USD|buy|44.5|43.95|45.85|Re-accumulation LPS|demand|Only if payrolls or strong US data knock it deeper into $44.10–44.65 and that holds, then a 1H candle closes back up — half size
-I|GBP/JPY|sell|209.4|210.25|207.6|LPSY retest|supply|A bounce back into 209.0–209.5 stalls under the box top and a 1H candle closes back down — small size, not 7:45–8:15 AM (yen talks)
-I|GBP/JPY|buy|207.3|206.85|208.9|LPS retest|demand|A dip into 207.0–207.5 holds and a 1H candle closes back up — small size; a yen-intervention drop could bring it here fast, so let the dust settle (waiting sinc
+I|GBP/JPY|sell|209.4|210.25|207.6|LPSY retest|supply|A bounce back into 209.0–209.5 stalls under the box top and a 1H candle closes back down — small size, not 7:15–7:45 AM (US payrolls) (waiting since Thursday)
+I|GBP/JPY|buy|207.3|206.85|208.9|LPS retest|demand|A dip into 207.0–207.5 holds and a 1H candle closes back up — small size; a risk-off or intervention drop could bring it here fast, so let the dust settle
 I|AUD/JPY|sell|106.95|107.3|106.12|LPSY retest|supply|A bounce into 106.75–107.20 stalls under Wednesday's 107.17 spike and a 1H candle closes back down — small size
 I|AUD/JPY|buy|105.95|105.7|106.7|LPS retest|demand|A dip into 105.80–106.10 holds and a 1H candle closes back up — small size; a yen-intervention drop could bring it here fast, so let the dust settle
-I|EUR/AUD|sell|1.6428|1.6475|1.6295|LPSY retest|supply|A bounce into 1.6424–1.6450 stalls under the broken floor and a 1H candle closes back down — not within 15 min of Lagarde (~3:00 AM)
-I|EUR/AUD|buy|1.6275|1.6235|1.638|LPS retest|demand|Only after a deeper drop into 1.6240–1.6282 holds and a 1H candle closes back up — small size (waiting since Wednesday)
+I|EUR/AUD|sell|1.6428|1.6475|1.6295|LPSY retest|supply|A bounce into 1.6424–1.6450 stalls under the broken floor and a 1H candle closes back down — not 7:15–7:45 AM (US payrolls) (waiting since Thursday)
+I|EUR/AUD|buy|1.6275|1.6235|1.638|LPS retest|demand|Only after a deeper drop into 1.6240–1.6282 holds and a 1H candle closes back up — small size
 E|2026-12-04T13:30Z|USD|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
 E|2026-12-04T13:30Z|XAU|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
 E|2026-12-04T13:30Z|XAG|🇺🇸 US nonfarm payrolls (Nov) — forecast +90K (previous +165K), unemployment 4.1%, wages +0
