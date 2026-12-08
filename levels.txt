@@ -1,4 +1,4 @@
-H|2026-12-08T07:38Z|desk Tue Dec 8 1:38 AM
+H|2026-12-08T12:45Z|desk Tue Dec 8 6:45 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -10,14 +10,14 @@ W|XAG/USD|overlap,london|
 W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
-I|USD/CAD|sell|1.4275|1.431|1.4195|LPSY retest|supply|A bounce into 1.4270–1.4300 stalls and a 1H candle closes back down — not within 15 min of the BoC (8:45 AM Wed), the Fed (1:00 PM Wed) or US CPI (7:30 AM Thu)
+I|USD/CAD|sell|1.4275|1.431|1.4195|LPSY retest|supply|Price pushes into 1.4270–1.4300 (it reached 1.4270 early Tuesday), stalls, and a 1H candle closes back down — not within 15 min of the BoC (8:45 AM Wed), the Fe
 I|USD/CAD|buy|1.416|1.4125|1.4245|Spring|demand|Price dips under Friday's 1.4176 low into 1.4140–1.4175, then a 1H candle closes back above 1.4160 — a hawkish BoC is the likely trigger
 I|EUR/USD|sell|1.0885|1.0915|1.081|Re-distribution LPSY|supply|Price pushes into 1.0880–1.0900, stalls, and a 1H candle closes back down — not around the Fed (1:00 PM Wed) or CPI (7:30 AM Thu)
 I|USD/JPY|buy|160.3|159.85|161.25|LPS retest|demand|A dip into 160.00–160.40 holds and a 1H candle closes back up — price is there now; not around the Fed (1:00 PM Wed) or CPI (7:30 AM Thu)
 I|USD/JPY|buy|159.7|159.25|160.7|Spring|demand|Price drops under 160.00 into 159.40–159.70, then a 1H candle closes back above 159.70 — not around the Fed or CPI
 I|GBP/USD|sell|1.303|1.3058|1.295|LPSY retest|supply|A bounce into 1.3015–1.3050 stalls and a 1H candle closes back down — smaller size; not within 15 min of the Fed, CPI or UK GDP
 I|GBP/USD|sell|1.3082|1.311|1.3|LPSY retest|supply|A bounce through 1.3050 into 1.3078–1.3110 stalls and a 1H candle closes back down — smaller size; not around the Fed, CPI or UK GDP
-I|XAU/USD|sell|3810|3850|3725|Upthrust / UTAD|supply|Gold pops into $3,800–3,830 and a 1H candle closes back under $3,800 — Sunday's copy filled in Monday's Asia pop; a second failed pop counts too. Small size; no
+I|XAU/USD|sell|3810|3850|3725|Upthrust / UTAD|supply|Gold pops into $3,800–3,830 and a 1H candle closes back under $3,800 — Sunday's copy filled in Monday's pop; a second failed pop counts too. Small size; not aro
 I|AUD/USD|sell|0.6612|0.6635|0.656|LPSY retest|supply|A bounce into 0.6600–0.6625 stalls and a 1H candle closes back down — wait until 10:00 PM tonight (30 min after the RBA)
 I|NZD/USD|sell|0.5415|0.544|0.5362|LPSY retest|supply|A bounce into 0.5400–0.5432 stalls and a 1H candle closes back down — price is at the bottom of the zone now; not within 15 min of the RBA (9:30 PM Mon) or 30 m
 I|NZD/USD|sell|0.5445|0.5468|0.5385|Re-distribution LPSY|supply|A hawkish RBNZ squeeze stalls in 0.5445–0.5486 and a 1H candle closes back down
