@@ -1,4 +1,4 @@
-H|2026-12-09T07:45Z|desk Wed Dec 9 1:45 AM
+H|2026-12-09T12:55Z|desk Wed Dec 9 6:55 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -10,29 +10,29 @@ W|XAG/USD|overlap,london|
 W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
-I|USD/CAD|sell|1.4275|1.431|1.4195|LPSY retest|supply|Price pushes into 1.4270–1.4300 (it reached 1.4270 early Tuesday), stalls, and a 1H candle closes back down — not within 15 min of the BoC (8:45 AM Wed), the Fe
-I|USD/CAD|buy|1.416|1.4125|1.4245|Spring|demand|Price dips under Friday's 1.4176 low into 1.4140–1.4175, then a 1H candle closes back above 1.4160 — a hawkish BoC is the likely trigger
+I|USD/CAD|sell|1.4275|1.431|1.4195|LPSY retest|supply|Price pushes into 1.4270–1.4300 again (it reached 1.4281 Tuesday), stalls, and a 1H candle closes back down — not 8:30–9:00 AM (BoC), 12:45–2:00 PM (Fed) today
+I|USD/CAD|buy|1.416|1.4125|1.4245|Spring|demand|Price dips under Friday's 1.4176 low into 1.4140–1.4175, then a 1H candle closes back above 1.4160 — a hawkish BoC is the likely trigger; not within 15 min of t
 I|EUR/USD|sell|1.0885|1.0915|1.081|Re-distribution LPSY|supply|Price pushes into 1.0880–1.0900, stalls, and a 1H candle closes back down — not 12:45–2:00 PM today (Fed) or around US CPI (7:30 AM Thu)
 I|EUR/USD|sell|1.0935|1.096|1.086|Re-distribution LPSY|supply|Only if the Fed squeezes the euro into 1.0925–1.0945 and it stalls, then a 1H candle closes back down — not before 2:00 PM today
 I|USD/JPY|buy|160.3|159.85|161.25|LPS retest|demand|A dip back into 160.00–160.40 holds and a 1H candle closes back up — not around the Fed (1:00 PM Wed) or CPI (7:30 AM Thu)
 I|USD/JPY|buy|159.7|159.25|160.7|Spring|demand|Price drops under 160.00 into 159.40–159.70, then a 1H candle closes back above 159.70 — not around the Fed or CPI
 I|GBP/USD|sell|1.303|1.3058|1.295|LPSY retest|supply|A pop above the 1.3011–1.3021 highs into 1.3025–1.3050 fails and a 1H candle closes back down — smaller size; not 12:45–2:00 PM today (Fed), around CPI or UK GD
 I|GBP/USD|sell|1.3082|1.311|1.3|LPSY retest|supply|A Fed squeeze through 1.3050 into 1.3078–1.3110 stalls and a 1H candle closes back down — smaller size; not before 2:00 PM today
-I|XAU/USD|sell|3810|3850|3725|Upthrust / UTAD|supply|Gold pops into $3,800–3,830 and a 1H candle closes back under $3,800 — Sunday's copy filled in Monday's pop; a second failed pop counts too. Small size; not aro
+I|XAU/USD|sell|3810|3850|3725|Upthrust / UTAD|supply|Gold pops into $3,800–3,830 and a 1H candle closes back under $3,800 — Sunday's copy filled Monday and is open; a fresh failed pop counts too. Small size; not 1
 I|AUD/USD|sell|0.6612|0.6635|0.656|LPSY retest|supply|A bounce into 0.6600–0.6625 stalls and a 1H candle closes back down — not within 15 min of the RBNZ (7:00 PM), China CPI (7:30 PM), the Fed or US CPI
 I|NZD/USD|sell|0.5415|0.544|0.5362|LPSY retest|supply|A bounce into 0.5400–0.5432 stalls and a 1H candle closes back down — only from 7:30 PM tonight (30 min after the RBNZ)
 I|NZD/USD|sell|0.5445|0.5468|0.5385|Re-distribution LPSY|supply|A hawkish RBNZ squeeze stalls in 0.5445–0.5486 and a 1H candle closes back down
-I|XAG/USD|sell|47.1|47.65|45.7|Upthrust / UTAD|supply|Silver pops into $46.80–47.50 and a 1H candle closes back under $46.80 — half size; not around the Fed or CPI
-I|XAG/USD|sell|44.4|45|43.1|SOW breakdown|none|A 4H candle closes below $44.50, then a weak bounce back toward $44.40 fails — half size
+I|XAG/USD|sell|47.1|47.65|45.7|Upthrust / UTAD|supply|Silver pops into $46.80–47.50 and a 1H candle closes back under $46.80 — half size; not 12:45–2:00 PM today (Fed) or around CPI (7:30 AM Thu)
+I|XAG/USD|sell|44.15|44.6|43.1|SOW breakdown|none|A 4H candle closes below $44.20 (under today's $44.28 wick), then a weak bounce toward $44.15 fails — half size; not around the Fed or CPI
 I|GBP/JPY|buy|207.3|206.85|208.9|LPS retest|demand|A dip into 207.0–207.5 holds and a 1H candle closes back up — not 12:45–2:00 PM today (Fed), around CPI or UK GDP
 I|AUD/JPY|sell|106.8|107.25|105.85|LPSY retest|supply|A bounce into 106.75–107.20 stalls and a 1H candle closes back down — not around the Fed or CPI
 I|AUD/JPY|buy|105.45|105.05|106.3|LPS retest|demand|After Tuesday's spring, a calm dip back into 105.35–105.65 holds and a 1H candle closes back up — not within 15 min of the RBNZ (7:00 PM) or China CPI (7:30 PM)
 I|EUR/AUD|sell|1.654|1.659|1.643|Upthrust / UTAD|supply|The cross pops to 1.6540–1.6590, stalls, and a 1H candle closes back under 1.6540 — small size; skip if a 4H candle closes above 1.6590; not 12:45–2:00 PM today
 I|EUR/AUD|buy|1.63|1.625|1.642|LPS retest|demand|A dip into 1.6260–1.6310 holds and a 1H candle closes back up — small size; not around the Fed or CPI
-E|2026-12-09T14:45Z|CAD|🇨🇦 Bank of Canada rate decision — hike to 2.75% ~92–95% priced
-E|2026-12-09T19:00Z|USD|🇺🇸 Fed rate decision + dot plot — hike to 4.00–4.25% fully priced; the 2027 dots matter ·
-E|2026-12-09T19:00Z|XAU|🇺🇸 Fed rate decision + dot plot — hike to 4.00–4.25% fully priced; the 2027 dots matter ·
-E|2026-12-09T19:00Z|XAG|🇺🇸 Fed rate decision + dot plot — hike to 4.00–4.25% fully priced; the 2027 dots matter ·
+E|2026-12-09T14:45Z|CAD|🇨🇦 Bank of Canada rate decision — hike to 2.75% expected; the tone on January matters (Nat
+E|2026-12-09T19:00Z|USD|🇺🇸 Fed rate decision + dot plot — hike to 4.00–4.25% ~95% priced (Waller reportedly open t
+E|2026-12-09T19:00Z|XAU|🇺🇸 Fed rate decision + dot plot — hike to 4.00–4.25% ~95% priced (Waller reportedly open t
+E|2026-12-09T19:00Z|XAG|🇺🇸 Fed rate decision + dot plot — hike to 4.00–4.25% ~95% priced (Waller reportedly open t
 E|2026-12-09T19:30Z|USD|🇺🇸 Fed Chair Warsh press conference
 E|2026-12-09T19:30Z|XAU|🇺🇸 Fed Chair Warsh press conference
 E|2026-12-09T19:30Z|XAG|🇺🇸 Fed Chair Warsh press conference
