@@ -1,4 +1,4 @@
-H|2026-12-10T07:45Z|desk Thu Dec 10 1:45 AM
+H|2026-12-10T12:47Z|desk Thu Dec 10 6:47 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -10,26 +10,25 @@ W|XAG/USD|overlap,london|
 W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
-I|USD/CAD|sell|1.4275|1.431|1.4195|LPSY retest|supply|Price pushes into 1.4270–1.4300 again (it reached 1.4281 Tuesday), stalls, and a 1H candle closes back down — not 8:30–9:00 AM (BoC), 12:45–2:00 PM (Fed) today
-I|USD/CAD|buy|1.416|1.4125|1.4245|Spring|demand|Price dips under Friday's 1.4176 low into 1.4140–1.4175, then a 1H candle closes back above 1.4160 — a hawkish BoC is the likely trigger; not within 15 min of t
+I|USD/CAD|buy|1.4282|1.4254|1.4345|LPS retest|demand|A calm dip into 1.4265–1.4300 holds and a 1H candle closes back up — not 7:15–7:45 AM today (US CPI)
 I|EUR/USD|sell|1.0925|1.0955|1.085|Upthrust / UTAD|supply|A pop above 1.0900 into 1.0915–1.0945 fails and a 1H candle closes back under 1.0915 — not 7:15–7:45 AM (US CPI)
 I|EUR/USD|buy|1.0818|1.0786|1.0884|LPS retest|demand|A dip into 1.0790–1.0825 holds and a 1H candle closes back up — not 7:15–7:45 AM (US CPI)
 I|USD/JPY|buy|160.3|159.85|161.25|LPS retest|demand|A dip into 160.00–160.40 holds and a 1H candle closes back up — not 7:15–7:45 AM Thu (US CPI)
 I|USD/JPY|buy|160.75|160.42|161.45|LPS retest|demand|A smaller dip into 160.60–160.85 holds and a 1H candle closes back up — not 7:15–7:45 AM Thu (US CPI)
 I|GBP/USD|sell|1.3082|1.311|1.3|LPSY retest|supply|A bounce into 1.3080–1.3110 stalls and a 1H candle closes back down — small size; not 7:15–7:45 AM today (US CPI) or around UK GDP (1:00 AM Fri)
 I|GBP/USD|buy|1.2988|1.2962|1.3045|LPS retest|demand|A dip into 1.2970–1.2995 holds and a 1H candle closes back up — small size; not 7:15–7:45 AM today (US CPI) or around UK GDP (1:00 AM Fri)
-I|XAU/USD|sell|3810|3850|3725|Upthrust / UTAD|supply|Gold pops into $3,800–3,830 and a 1H candle closes back under $3,800 — Sunday's copy filled Monday and is open; a fresh failed pop counts too. Small size; not 1
+I|XAU/USD|sell|3825|3858|3757|LPSY retest|supply|Gold bounces into $3,800–3,830, stalls, and a 1H candle closes back down — small size; not 7:15–7:45 AM today (US CPI)
 I|AUD/USD|sell|0.6612|0.6635|0.656|LPSY retest|supply|A push into 0.6600–0.6625 stalls and a 1H candle closes back under 0.6600 — not 7:15–7:45 AM Thu (US CPI)
 I|NZD/USD|sell|0.5462|0.549|0.5402|LPSY retest|supply|A push into 0.5445–0.5486 stalls and a 1H candle closes back down — not 7:15–7:45 AM Thu (US CPI)
 I|NZD/USD|buy|0.5398|0.5376|0.5444|LPS retest|demand|A dip into 0.5385–0.5400 holds and a 1H candle closes back up — not 7:15–7:45 AM Thu (US CPI)
-I|XAG/USD|sell|47.1|47.65|45.7|Upthrust / UTAD|supply|Silver pops into $46.80–47.50 and a 1H candle closes back under $46.80 — half size; not 12:45–2:00 PM today (Fed) or around CPI (7:30 AM Thu)
-I|XAG/USD|sell|44.15|44.6|43.1|SOW breakdown|none|A 4H candle closes below $44.20 (under today's $44.28 wick), then a weak bounce toward $44.15 fails — half size; not around the Fed or CPI
+I|XAG/USD|sell|46.85|47.4|45.1|LPSY retest|supply|Silver bounces into $46.80–47.20, stalls, and a 1H candle closes back down — half size; not 7:15–7:45 AM today (US CPI)
+I|XAG/USD|sell|44.15|44.6|43.1|SOW breakdown|none|A 4H candle closes below $44.20, then a weak bounce toward $44.15 fails — half size; not 7:15–7:45 AM today (US CPI)
 I|GBP/JPY|buy|209.2|208.7|210.3|LPS retest|demand|A calm dip into 208.85–209.30 holds and a 1H candle closes back up — not 7:15–7:45 AM today (US CPI) or around UK GDP (1:00 AM Fri)
 I|GBP/JPY|buy|208.25|207.75|209.3|LPS retest|demand|A deeper dip into 207.95–208.35 holds and a 1H candle closes back up — skip it if the yen is jumping on intervention; not around US CPI or UK GDP
 I|AUD/JPY|sell|106.8|107.25|105.85|LPSY retest|supply|A push into 106.75–107.20 stalls and a 1H candle closes back down — not 7:15–7:45 AM Thu (US CPI)
 I|AUD/JPY|buy|105.62|105.15|106.65|LPS retest|demand|A calm dip into 105.35–105.75 holds and a 1H candle closes back up — not 7:15–7:45 AM Thu (US CPI)
 I|EUR/AUD|sell|1.657|1.6612|1.648|Upthrust / UTAD|supply|The cross pops past ~1.6565 into 1.6540–1.6595, stalls, and a 1H candle closes back under 1.6565 — very small size; not 7:15–7:45 AM (US CPI)
 I|EUR/AUD|buy|1.646|1.6425|1.6535|LPS retest|demand|A dip into 1.6440–1.6470 holds and a 1H candle closes back up — very small size; not 7:15–7:45 AM (US CPI)
-E|2026-12-10T13:30Z|USD|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (0.0% m/m), core 2.9% y/y (+0.2% m/m) + week
-E|2026-12-10T13:30Z|XAU|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (0.0% m/m), core 2.9% y/y (+0.2% m/m) + week
-E|2026-12-10T13:30Z|XAG|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (0.0% m/m), core 2.9% y/y (+0.2% m/m) + week
+E|2026-12-10T13:30Z|USD|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (about −0.1% m/m), core 2.9% y/y (+0.2% m/m)
+E|2026-12-10T13:30Z|XAU|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (about −0.1% m/m), core 2.9% y/y (+0.2% m/m)
+E|2026-12-10T13:30Z|XAG|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (about −0.1% m/m), core 2.9% y/y (+0.2% m/m)
