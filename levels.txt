@@ -29,6 +29,3 @@ I|AUD/JPY|sell|106.8|107.25|105.85|LPSY retest|supply|A push into 106.75–107.2
 I|AUD/JPY|buy|105.62|105.15|106.65|LPS retest|demand|A calm dip into 105.35–105.75 holds and a 1H candle closes back up — not 7:15–7:45 AM Thu (US CPI)
 I|EUR/AUD|sell|1.657|1.6612|1.648|Upthrust / UTAD|supply|The cross pops past ~1.6565 into 1.6540–1.6595, stalls, and a 1H candle closes back under 1.6565 — very small size; not 7:15–7:45 AM (US CPI)
 I|EUR/AUD|buy|1.646|1.6425|1.6535|LPS retest|demand|A dip into 1.6440–1.6470 holds and a 1H candle closes back up — very small size; not 7:15–7:45 AM (US CPI)
-E|2026-12-10T13:30Z|USD|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (about −0.1% m/m), core 2.9% y/y (+0.2% m/m)
-E|2026-12-10T13:30Z|XAU|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (about −0.1% m/m), core 2.9% y/y (+0.2% m/m)
-E|2026-12-10T13:30Z|XAG|🇺🇸 US CPI inflation (Nov) — headline 3.7% y/y (about −0.1% m/m), core 2.9% y/y (+0.2% m/m)
