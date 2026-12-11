@@ -1,4 +1,4 @@
-H|2026-12-11T07:38Z|desk Fri Dec 11 1:38 AM
+H|2026-12-11T12:55Z|desk Fri Dec 11 6:55 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -10,18 +10,18 @@ W|XAG/USD|overlap,london|
 W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
-I|USD/CAD|buy|1.4282|1.4254|1.4345|LPS retest|demand|A calm dip into 1.4265–1.4300 holds and a 1H candle closes back up — not 7:15–7:45 AM today (US CPI)
+I|USD/CAD|buy|1.4305|1.4275|1.4375|LPS retest|demand|A calm dip into 1.4290–1.4315 holds and a 1H candle closes back up — before 11 AM; Friday, so close it before the weekend
 I|EUR/USD|sell|1.0805|1.0832|1.074|Re-distribution LPSY|supply|A weak bounce into 1.0790–1.0825 stalls and a 1H candle closes back under 1.0790 — not 12:45–1:15 PM (Waller); be flat before the weekend
 I|EUR/USD|buy|1.0722|1.0692|1.0785|Spring|demand|A quick drop under 1.0700–1.0735 snaps back and a 1H candle closes back inside the zone — very small size, against the trend
 I|USD/JPY|buy|160.9|160.6|161.95|LPS retest|demand|A dip into 160.70–161.00 holds and a 1H candle closes back up — skip it if Tokyo officials are warning about the yen
 I|USD/JPY|buy|160.3|159.85|161.25|LPS retest|demand|A deeper dip into 160.00–160.40 holds and a 1H candle closes back up
 I|GBP/USD|sell|1.2952|1.298|1.2885|LPSY retest|supply|A bounce into 1.2940–1.2970 stalls and a 1H candle closes back down — small size; not 12:45–1:15 PM (Waller)
 I|GBP/USD|sell|1.3008|1.304|1.289|Re-distribution LPSY|supply|A bigger bounce into 1.3000–1.3030 stalls and a 1H candle closes back down — small size; be flat before the weekend
-I|XAU/USD|sell|3825|3858|3757|LPSY retest|supply|Gold bounces into $3,800–3,830, stalls, and a 1H candle closes back down — small size; not 7:15–7:45 AM today (US CPI)
+I|XAU/USD|sell|3765|3792|3655|LPSY retest|supply|Gold bounces into $3,750–3,775, stalls, and a 1H candle closes back down — small size; before 11 AM; close before the weekend
 I|AUD/USD|sell|0.6538|0.6568|0.645|LPSY retest|supply|A bounce into 0.6520–0.6555 stalls and a 1H candle closes back down — never sell below 0.6520
 I|NZD/USD|sell|0.5393|0.5407|0.5364|LPSY retest|supply|A bounce into 0.5385–0.5400 stalls and a 1H candle closes back down — never sell below 0.5380
-I|XAG/USD|sell|46.85|47.4|45.1|LPSY retest|supply|Silver bounces into $46.80–47.20, stalls, and a 1H candle closes back down — half size; not 7:15–7:45 AM today (US CPI)
-I|XAG/USD|sell|44.15|44.6|43.1|SOW breakdown|none|A 4H candle closes below $44.20, then a weak bounce toward $44.15 fails — half size; not 7:15–7:45 AM today (US CPI)
+I|XAG/USD|sell|44.7|45.25|42.75|LPSY retest|supply|Silver bounces into $44.50–45.10, stalls, and a 1H candle closes back down — half size; before 11 AM; close before the weekend
+I|XAG/USD|sell|41.9|42.45|40.4|SOW breakdown|none|A 4H candle closes below $42.00, then a weak bounce toward $41.90 fails — half size
 I|GBP/JPY|sell|209.15|209.55|208.2|LPSY retest|supply|A bounce into 208.85–209.35 stalls and a 1H candle closes back down — very small size; not 12:45–1:15 PM (Waller)
 I|GBP/JPY|buy|207.85|207.4|208.8|Spring|demand|A quick drop under 207.70–208.10 snaps back and a 1H candle closes back above 207.85 — very small size; skip it if the yen is jumping on intervention
 I|AUD/JPY|sell|105.55|105.85|104.85|LPSY retest|supply|A bounce into 105.35–105.75 stalls and a 1H candle closes back down
