@@ -30,7 +30,6 @@ I|AUD/JPY|sell|105.55|105.85|104.85|LPSY retest|supply|A bounce into 105.35–10
 I|AUD/JPY|buy|104.5|104.2|105.3|Spring|demand|Price pokes under 104.40 and a 1H candle closes back above 104.50 — a calm dip without the fake-out doesn't count
 I|EUR/AUD|buy|1.6455|1.6415|1.6585|Spring|demand|A quick drop under 1.6440–1.6480 snaps back and a 1H candle closes back above 1.6460 — very small size
 I|EUR/AUD|sell|1.6605|1.6645|1.649|LPSY retest|supply|A bounce into 1.6595–1.6625 stalls and a 1H candle closes back down — very small size; not 7:00–8:15 AM Thursday (ECB)
-E|2026-12-14T13:30Z|CAD|🇨🇦 Canada CPI inflation (Nov) — 2.6% y/y expected vs 3.1% (−0.3% m/m; core near 2%); first
 E|2026-12-16T07:00Z|GBP|🇬🇧 UK CPI inflation (Nov) — 3.7–3.9% expected vs 3.6%; the last big number before Thursday
 E|2026-12-16T13:30Z|USD|🇺🇸 US retail sales (Nov) — flat expected (0.0% m/m after +0.2%)
 E|2026-12-16T13:30Z|XAU|🇺🇸 US retail sales (Nov) — flat expected (0.0% m/m after +0.2%)
