@@ -1,4 +1,4 @@
-H|2026-12-15T07:40Z|desk Tue Dec 15 1:40 AM
+H|2026-12-15T12:40Z|desk Tue Dec 15 6:40 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -10,22 +10,22 @@ W|XAG/USD|overlap,london|
 W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
-I|USD/CAD|buy|1.4318|1.4282|1.4398|LPS retest|demand|A dip into 1.4290–1.4330 holds and a 1H candle closes back up — not 7:15–7:45 AM today (Canada CPI)
-I|USD/CAD|buy|1.4428|1.4395|1.4498|SOS breakout|none|Only after a 4H candle closes above 1.4420: a retest near 1.4428 holds and a 1H candle closes back up — never buy the CPI spike itself
+I|USD/CAD|buy|1.4418|1.4392|1.449|LPS retest|demand|A pullback into 1.4400–1.4420 holds and a 1H candle closes back up — not 7:15–7:45 AM (US PPI today, US retail sales Wed)
+I|USD/CAD|buy|1.435|1.4315|1.443|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.4325–1.4355: it holds and a 1H candle closes back up — skip it if price slices through without pausing
 I|EUR/USD|sell|1.0805|1.083|1.0754|Re-distribution LPSY|supply|A bounce into 1.0785–1.0815 stalls and a 1H candle closes back down — not 7:15–7:45 AM (US PPI today, retail sales Wed)
 I|EUR/USD|sell|1.0895|1.094|1.076|Re-distribution LPSY|supply|Only if a squeeze (e.g. the ECB) reaches 1.0890–1.0915: it stalls and a 1H candle closes back down — not 7:00–8:15 AM Thursday
 I|USD/JPY|buy|161.2|160.96|161.7|LPS retest|demand|A pullback into 161.00–161.36 holds and a 1H candle closes back up — not from Thursday 6 PM until the BoJ has settled
 I|USD/JPY|buy|160.35|159.85|161.45|LPS retest|demand|A deeper dip into 160.15–160.45 holds and a 1H candle closes back up — skip it if Tokyo has just intervened
 I|GBP/USD|sell|1.288|1.2912|1.2805|Re-distribution LPSY|supply|A bounce back into 1.2865–1.2900 stalls and a 1H candle closes back down — small size; not around UK CPI (Wed 1 AM) or the BoE (Thu 6 AM)
 I|GBP/USD|sell|1.295|1.299|1.2865|LPSY retest|supply|Only if a squeeze reaches 1.2946–1.2975: it stalls and a 1H candle closes back down — small size
-I|XAU/USD|sell|3745|3772|3665|LPSY retest|supply|Gold bounces back into $3,740–3,760, stalls, and a 1H candle closes back down — small size; not 7:15–7:45 AM Tue/Wed
+I|XAU/USD|sell|3745|3772|3665|LPSY retest|supply|Gold bounces into $3,740–3,760, stalls, and a 1H candle closes back down — small size; not 7:15–7:45 AM (US PPI today, US retail sales Wed)
 I|XAU/USD|sell|3585|3620|3505|SOW breakdown|none|Only after a 4H candle closes below $3,590: a weak retest near $3,585 fails — small size; never sell into the $3,635–3,660 floor
 I|AUD/USD|sell|0.6492|0.6512|0.645|LPSY retest|supply|A bounce into 0.6480–0.6500 stalls and a 1H candle closes back down — not 7:45–8:15 PM tonight (China data) or 6:15–6:45 PM Wed (Australia jobs)
 I|AUD/USD|sell|0.654|0.6568|0.645|LPSY retest|supply|A bigger bounce into 0.6535–0.6560 stalls and a 1H candle closes back down — never sell below 0.6460
 I|NZD/USD|buy|0.5332|0.5312|0.538|Spring|demand|A quick drop under 0.5330 snaps back and a 1H candle closes back above 0.5335 — half size; a slow grind lower doesn't count
 I|NZD/USD|sell|0.5395|0.5412|0.5352|LPSY retest|supply|A bounce into 0.5385–0.5405 stalls and a 1H candle closes back down — not 3:30–4:00 PM Wed (NZ GDP)
-I|XAG/USD|sell|44.7|45.25|42.75|LPSY retest|supply|Silver bounces into $44.45–45.10, stalls, and a 1H candle closes back down — half size; not 7:15–7:45 AM Tue/Wed
-I|XAG/USD|sell|41.9|42.45|40.4|SOW breakdown|none|A 4H candle closes below $42.00, then a weak bounce toward $41.90 fails — half size; not 7:15–7:45 AM Tue/Wed
+I|XAG/USD|sell|44.1|44.65|42|LPSY retest|supply|Silver bounces into $44.00–44.50, stalls, and a 1H candle closes back down — half size; not 7:15–7:45 AM (US PPI today, US retail sales Wed)
+I|XAG/USD|sell|41.25|41.65|40.4|SOW breakdown|none|Only after a 4H candle closes below $41.30: a weak retest near $41.25 fails — half size; never sell into the $41.30–41.75 floor
 I|GBP/JPY|sell|207.95|208.3|207.15|LPSY retest|supply|A bounce back into 207.70–208.10 stalls and a 1H candle closes back down — very small size; not around UK CPI (Wed 1 AM) or from Thu 5:45 AM until the BoJ has s
 I|GBP/JPY|buy|206.95|206.6|207.68|Spring|demand|A quick drop under 206.85 snaps back and a 1H candle closes back above 206.95 — very small size; skip it if the yen is jumping on intervention
 I|AUD/JPY|buy|104.45|104.1|105.25|Spring|demand|Price pokes under 104.30 and a 1H candle closes back above 104.50 — a slow drift lower without the fake-out doesn't count; not 6:15–6:45 PM Wed (Australia jobs)
