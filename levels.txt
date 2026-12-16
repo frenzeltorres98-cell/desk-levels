@@ -32,9 +32,6 @@ I|AUD/JPY|sell|104.6|104.88|103.98|LPSY retest|supply|A bounce into 104.30–104
 I|AUD/JPY|sell|105.45|105.85|104.35|LPSY retest|supply|Only if a bigger squeeze reaches 105.35–105.75: it stalls and a 1H candle closes back down — never sell below 104.10
 I|EUR/AUD|buy|1.67|1.6655|1.681|LPS retest|demand|A pullback into 1.6665–1.6705 holds and a 1H candle closes back up — very small size; not 6:15–6:45 PM today (Australia jobs)
 I|EUR/AUD|buy|1.6635|1.6595|1.676|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.6605–1.6640: it holds and a 1H candle closes back up — very small size; skip it if price slices through without pausing
-E|2026-12-16T13:30Z|USD|🇺🇸 US retail sales (Nov) — flat expected (0.0% m/m after +0.2%); a strong number backs a J
-E|2026-12-16T13:30Z|XAU|🇺🇸 US retail sales (Nov) — flat expected (0.0% m/m after +0.2%); a strong number backs a J
-E|2026-12-16T13:30Z|XAG|🇺🇸 US retail sales (Nov) — flat expected (0.0% m/m after +0.2%); a strong number backs a J
 E|2026-12-16T21:45Z|NZD|🇳🇿 New Zealand Q3 GDP — +0.5% q/q expected after +0.2%
 E|2026-12-17T00:30Z|AUD|🇦🇺 Australia jobs report (Nov) — +20K expected after −43.5K (CBA sees +35K); unemployment 
 E|2026-12-17T12:00Z|GBP|🇬🇧 Bank of England rate decision + minutes — hike to 4.25% still expected but less certain
