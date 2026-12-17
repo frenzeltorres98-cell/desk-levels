@@ -1,4 +1,4 @@
-H|2026-12-16T23:50Z|desk Wed Dec 16 5:50 PM
+H|2026-12-17T07:38Z|desk Thu Dec 17 1:38 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -12,12 +12,12 @@ W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
 I|USD/CAD|buy|1.4418|1.4392|1.449|LPS retest|demand|Another pullback into 1.4400–1.4420 holds and a 1H candle closes back up — not 7:15–7:45 AM (US retail sales)
 I|USD/CAD|buy|1.436|1.4325|1.444|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.4335–1.4370: it holds and a 1H candle closes back up — skip it if price slices through without pausing
-I|EUR/USD|sell|1.08|1.0822|1.0752|Re-distribution LPSY|supply|A bounce into 1.0775–1.0805 stalls and a 1H candle closes back down — not 7:15–7:45 AM (US retail sales)
-I|EUR/USD|sell|1.0895|1.094|1.076|Re-distribution LPSY|supply|Only if a squeeze (e.g. the ECB) reaches 1.0890–1.0915: it stalls and a 1H candle closes back down — not 7:00–8:15 AM Thursday
+I|EUR/USD|sell|1.0725|1.075|1.0672|Re-distribution LPSY|supply|A bounce into 1.0700–1.0735 stalls and a 1H candle closes back down — not 7:00–8:15 AM today (ECB + Lagarde)
+I|EUR/USD|sell|1.0795|1.0822|1.0735|Re-distribution LPSY|supply|Only if a squeeze (e.g. a hawkish ECB) reaches 1.0775–1.0805: it stalls and a 1H candle closes back down — wait until after 8:15 AM
 I|USD/JPY|buy|161.75|161.5|162.45|LPS retest|demand|A pullback into 161.65–161.85 holds and a 1H candle closes back up — not 6:15–6:45 PM tonight (Australia jobs) or from Thursday 6 PM until the BoJ has settled
 I|USD/JPY|buy|161.2|160.95|161.8|LPS retest|demand|Only if a deeper dip reaches 161.00–161.36: it holds and a 1H candle closes back up — skip it if Tokyo has just intervened
-I|GBP/USD|sell|1.286|1.2885|1.2805|LPSY retest|supply|A bounce into 1.2845–1.2880 stalls and a 1H candle closes back down — small size; not 2:15–2:45 AM (UK PMIs) or 7:15–7:45 AM (US retail sales)
-I|GBP/USD|sell|1.294|1.2975|1.285|LPSY retest|supply|Only if a squeeze (e.g. a hawkish BoE Thursday) reaches 1.2920–1.2965: it stalls and a 1H candle closes back down — small size; not 5:45–6:30 AM Thursday
+I|GBP/USD|sell|1.2815|1.284|1.2735|LPSY retest|supply|A bounce into 1.2800–1.2825 stalls and a 1H candle closes back down — small size; not 5:45–6:30 AM (BoE) or 7:00–8:15 AM (ECB)
+I|GBP/USD|sell|1.2865|1.289|1.2805|LPSY retest|supply|Only if a squeeze (e.g. a hawkish BoE) reaches 1.2845–1.2880: it stalls and a 1H candle closes back down — small size; wait 30 minutes after the BoE
 I|XAU/USD|sell|3718|3738|3665|LPSY retest|supply|Gold bounces into $3,705–3,728, stalls, and a 1H candle closes back down — small size; not 7:15–7:45 AM (US retail sales)
 I|XAU/USD|sell|3585|3620|3505|SOW breakdown|none|Only after a 4H candle closes below $3,590: a weak retest near $3,585 fails — small size; never sell into the $3,635–3,660 floor
 I|AUD/USD|sell|0.6435|0.6458|0.638|LPSY retest|supply|A bounce into 0.6420–0.6445 stalls and a 1H candle closes back down — not 6:15–6:45 PM tonight (Australia jobs)
@@ -26,15 +26,13 @@ I|NZD/USD|sell|0.534|0.5356|0.5304|LPSY retest|supply|A bounce into 0.5330–0.5
 I|NZD/USD|sell|0.5392|0.5412|0.534|LPSY retest|supply|Only if a bigger squeeze reaches 0.5385–0.5405: it stalls and a 1H candle closes back down — half size; never sell below 0.5310
 I|XAG/USD|sell|43.25|43.6|41.8|LPSY retest|supply|Silver bounces into $43.10–43.40, stalls, and a 1H candle closes back down — half size; not 7:15–7:45 AM (US retail sales)
 I|XAG/USD|sell|41.25|41.65|40.4|SOW breakdown|none|Only after a 4H candle closes below $41.30: a weak retest near $41.25 fails — half size; never sell into the $41.30–41.75 floor
-I|GBP/JPY|sell|208.05|208.4|207.15|LPSY retest|supply|A bounce back to the top of 207.70–208.10 stalls and a 1H candle closes back down — very small size; not 2:15–2:45 AM today (UK PMIs) or from Thu 5:45 AM until
-I|GBP/JPY|buy|206.9|206.55|207.65|Spring|demand|A quick drop under 206.85 snaps back and a 1H candle closes back above 206.90 — very small size; skip it if the yen is jumping on intervention or the BoJ
+I|GBP/JPY|sell|208|208.4|207|LPSY retest|supply|A bounce into 207.70–208.10 stalls and a 1H candle closes back down — very small size; not 5:45–6:30 AM (BoE) or from 5:15 PM until the BoJ has settled
+I|GBP/JPY|buy|206.45|206.1|207.4|Spring|demand|A quick drop under Wednesday's 206.38 low snaps back and a 1H candle closes back above 206.45 — very small size; skip it if the yen is jumping on the BoJ or int
 I|AUD/JPY|sell|103.85|104.05|103.35|LPSY retest|supply|A bounce into 103.75–103.95 stalls and a 1H candle closes back down — not 6:15–6:45 PM tonight (Australia jobs) or from Thursday 6 PM until the BoJ has settled
 I|AUD/JPY|sell|104.5|104.88|103.6|LPSY retest|supply|Only if a bigger squeeze reaches 104.30–104.80: it stalls and a 1H candle closes back down — never sell below 103.45
-I|EUR/AUD|buy|1.67|1.6655|1.681|LPS retest|demand|A pullback into 1.6665–1.6705 holds and a 1H candle closes back up — very small size; not 6:15–6:45 PM today (Australia jobs)
-I|EUR/AUD|buy|1.6635|1.6595|1.676|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.6605–1.6640: it holds and a 1H candle closes back up — very small size; skip it if price slices through without pausing
-E|2026-12-17T00:30Z|AUD|🇦🇺 Australia jobs report (Nov) — +25K expected after −43.5K (CBA sees +35K); unemploymen
-E|2026-12-17T00:30Z|NZD|🇦🇺 Australia jobs report (Nov) — +25K expected after −43.5K (CBA sees +35K); unemploymen
-E|2026-12-17T12:00Z|GBP|🇬🇧 Bank of England rate decision + minutes — hike to 4.25% still expected but less certa
-E|2026-12-17T13:15Z|EUR|🇪🇺 ECB rate decision — 25 bp hike to 2.75% (deposit rate) widely expected; new forecasts
+I|EUR/AUD|buy|1.6625|1.659|1.674|LPS retest|demand|A dip into 1.6605–1.6640 holds and a 1H candle closes back up — very small size; not 7:00–8:15 AM today (ECB + Lagarde)
+I|EUR/AUD|buy|1.653|1.649|1.664|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.6495–1.6530: it holds and a 1H candle closes back up — very small size; skip it if price slices through without pausing
+E|2026-12-17T12:00Z|GBP|🇬🇧 Bank of England rate decision + minutes — hike to 4.25% ~70–78% priced (OIS 78%) afte
+E|2026-12-17T13:15Z|EUR|🇪🇺 ECB rate decision — 25 bp hike to 2.75% (deposit rate) ~93–95% priced; new forecasts 
 E|2026-12-17T13:45Z|EUR|🇪🇺 ECB President Lagarde press conference — any hint of a March hike matters
 E|2026-12-18T03:00Z|JPY|🇯🇵 Bank of Japan rate decision — hike to 1.50% ~93% priced; the hint on further hikes ma
