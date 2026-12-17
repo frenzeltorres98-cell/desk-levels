@@ -32,6 +32,4 @@ I|AUD/JPY|sell|103.85|104.05|103.35|LPSY retest|supply|A bounce into 103.75–10
 I|AUD/JPY|sell|104.5|104.88|103.6|LPSY retest|supply|Only if a bigger squeeze reaches 104.30–104.80: it stalls and a 1H candle closes back down — never sell below 103.45
 I|EUR/AUD|buy|1.6625|1.659|1.674|LPS retest|demand|A dip into 1.6605–1.6640 holds and a 1H candle closes back up — very small size; not 7:00–8:15 AM today (ECB + Lagarde)
 I|EUR/AUD|buy|1.653|1.649|1.664|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.6495–1.6530: it holds and a 1H candle closes back up — very small size; skip it if price slices through without pausing
-E|2026-12-17T13:15Z|EUR|🇪🇺 ECB rate decision — 25 bp hike to 2.75% (deposit rate) ~93–95% priced; new forecasts 
-E|2026-12-17T13:45Z|EUR|🇪🇺 ECB President Lagarde press conference — any hint of a March hike matters
 E|2026-12-18T03:00Z|JPY|🇯🇵 Bank of Japan rate decision — hike to 1.50% ~93% priced; the hint on further hikes ma
