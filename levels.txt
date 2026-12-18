@@ -1,4 +1,4 @@
-H|2026-12-18T07:40Z|desk Fri Dec 18 1:40 AM
+H|2026-12-18T12:40Z|desk Fri Dec 18 6:40 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -10,7 +10,7 @@ W|XAG/USD|overlap,london|
 W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
-I|USD/CAD|buy|1.4418|1.4392|1.449|LPS retest|demand|A pullback into 1.4400–1.4420 holds and a 1H candle closes back up — not 7:00–7:45 AM (ECB, US claims, Canada PPI)
+I|USD/CAD|buy|1.4418|1.4392|1.449|LPS retest|demand|Another pullback into 1.4400–1.4420 holds and a 1H candle closes back up — not 7:15–7:45 AM (Canada retail sales), none after 11 AM
 I|USD/CAD|buy|1.436|1.4325|1.444|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.4335–1.4370: it holds and a 1H candle closes back up — skip it if price slices through without pausing
 I|EUR/USD|sell|1.079|1.0815|1.0735|LPSY retest|supply|A rally into 1.0770–1.0805 stalls and a 1H candle closes back down — not right around the 9:00 AM option expiry; no new trades after 11 AM Friday
 I|EUR/USD|sell|1.086|1.089|1.0795|Re-distribution LPSY|supply|Only if the rally reaches 1.0840–1.0870: it stalls and a 1H candle closes back down — skip it if price slices through without pausing
@@ -18,13 +18,13 @@ I|USD/JPY|sell|161.78|161.95|161.42|LPSY retest|supply|A bounce into 161.65–16
 I|USD/JPY|buy|160.65|160.35|161.3|LPS retest|demand|Only if a deeper dip reaches 160.50–160.75: it holds and a 1H candle closes back up — after the BoJ and Ueda have settled; skip it if Japan confirms interventio
 I|GBP/USD|sell|1.2865|1.2895|1.279|LPSY retest|supply|A rally into 1.2845–1.2880 stalls and a 1H candle closes back down — small size; no new trades after 11 AM Friday
 I|GBP/USD|sell|1.295|1.2985|1.2875|LPSY retest|supply|Only if a bigger squeeze reaches 1.2920–1.2965: it stalls and a 1H candle closes back down — small size
-I|XAU/USD|sell|3718|3738|3665|LPSY retest|supply|Gold bounces into $3,705–3,728, stalls, and a 1H candle closes back down — small size; not 7:00–8:00 AM (ECB, US claims, Lagarde)
+I|XAU/USD|sell|3710|3733|3660|LPSY retest|supply|Gold bounces back into $3,705–3,728, stalls, and a 1H candle closes back down — small size; not 7:15–7:45 AM (Canada retail sales), none after 11 AM
 I|XAU/USD|sell|3585|3620|3505|SOW breakdown|none|Only after a 4H candle closes below $3,590: a weak retest near $3,585 fails — small size; never sell into the $3,590–3,660 floors
 I|AUD/USD|sell|0.649|0.6512|0.642|LPSY retest|supply|A bounce into 0.6475–0.6500 stalls and a 1H candle closes back down — not 8:30–9:30 PM Edmonton (BoJ)
 I|AUD/USD|sell|0.6542|0.6565|0.648|LPSY retest|supply|Only if a bigger squeeze reaches 0.6530–0.6555: it stalls and a 1H candle closes back down — never sell below 0.6450
 I|NZD/USD|sell|0.534|0.5356|0.5304|LPSY retest|supply|The bounce stalls in 0.5330–0.5350 and a 1H candle closes back down — half size; not 8:30–9:30 PM Edmonton (BoJ); same as Wednesday's open idea
 I|NZD/USD|sell|0.5392|0.5412|0.534|LPSY retest|supply|Only if a bigger squeeze reaches 0.5385–0.5405: it stalls and a 1H candle closes back down — half size; never sell below 0.5310
-I|XAG/USD|sell|43.2|43.65|42|LPSY retest|supply|Silver stalls in $43.10–43.45 (today's high $43.46) and a 1H candle closes back down — sell near $43.20, half size; not 7:00–8:00 AM (ECB, US claims, Lagarde)
+I|XAG/USD|sell|43.85|44.3|42.6|Upthrust / UTAD|supply|Silver pops above Thursday's $43.93 high, fails, and a 1H candle closes back under $43.85 — half size; not 7:15–7:45 AM (Canada retail sales), none after 11 AM
 I|XAG/USD|sell|41.25|41.65|40.4|SOW breakdown|none|Only after a 4H candle closes below $41.30: a weak retest near $41.25 fails — half size; never sell into the $41.30–41.75 floor
 I|GBP/JPY|sell|207|207.35|205.6|LPSY retest|supply|A bounce into 206.85–207.25 stalls and a 1H candle closes back down — very small size; no new trades after 11 AM Friday
 I|GBP/JPY|sell|207.95|208.3|206.95|Re-distribution LPSY|supply|Only if a bigger bounce reaches 207.70–208.10: it stalls and a 1H candle closes back down — very small size
