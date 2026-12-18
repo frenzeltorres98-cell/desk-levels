@@ -1,4 +1,4 @@
-H|2026-12-17T12:45Z|desk Thu Dec 17 6:45 AM
+H|2026-12-17T23:55Z|desk Thu Dec 17 5:55 PM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -14,22 +14,22 @@ I|USD/CAD|buy|1.4418|1.4392|1.449|LPS retest|demand|A pullback into 1.4400–1.4
 I|USD/CAD|buy|1.436|1.4325|1.444|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.4335–1.4370: it holds and a 1H candle closes back up — skip it if price slices through without pausing
 I|EUR/USD|sell|1.0725|1.075|1.0672|Re-distribution LPSY|supply|A bounce into 1.0700–1.0735 stalls and a 1H candle closes back down — not 7:00–8:15 AM today (ECB + Lagarde)
 I|EUR/USD|sell|1.0795|1.0822|1.0735|Re-distribution LPSY|supply|Only if a squeeze (e.g. a hawkish ECB) reaches 1.0775–1.0805: it stalls and a 1H candle closes back down — wait until after 8:15 AM
-I|USD/JPY|buy|161.75|161.5|162.45|LPS retest|demand|A pullback into 161.65–161.85 holds and a 1H candle closes back up — not 6:15–6:45 PM tonight (Australia jobs) or from Thursday 6 PM until the BoJ has settled
-I|USD/JPY|buy|161.2|160.95|161.8|LPS retest|demand|Only if a deeper dip reaches 161.00–161.36: it holds and a 1H candle closes back up — skip it if Tokyo has just intervened
+I|USD/JPY|sell|161.78|161.95|161.42|LPSY retest|supply|A bounce into 161.65–161.85 stalls and a 1H candle closes back down — only after the BoJ and Ueda have settled (~1:30 AM Edmonton or later); small size
+I|USD/JPY|buy|160.65|160.35|161.3|LPS retest|demand|Only if a deeper dip reaches 160.50–160.75: it holds and a 1H candle closes back up — after the BoJ and Ueda have settled; skip it if Japan confirms interventio
 I|GBP/USD|sell|1.2815|1.284|1.2735|LPSY retest|supply|A bounce into 1.2800–1.2825 stalls and a 1H candle closes back down — small size; not 5:45–6:30 AM (BoE) or 7:00–8:15 AM (ECB)
 I|GBP/USD|sell|1.2865|1.289|1.2805|LPSY retest|supply|Only if a squeeze (e.g. a hawkish BoE) reaches 1.2845–1.2880: it stalls and a 1H candle closes back down — small size; wait 30 minutes after the BoE
 I|XAU/USD|sell|3718|3738|3665|LPSY retest|supply|Gold bounces into $3,705–3,728, stalls, and a 1H candle closes back down — small size; not 7:00–8:00 AM (ECB, US claims, Lagarde)
 I|XAU/USD|sell|3585|3620|3505|SOW breakdown|none|Only after a 4H candle closes below $3,590: a weak retest near $3,585 fails — small size; never sell into the $3,590–3,660 floors
-I|AUD/USD|sell|0.6435|0.6458|0.638|LPSY retest|supply|A bounce into 0.6420–0.6445 stalls and a 1H candle closes back down — not 6:15–6:45 PM tonight (Australia jobs)
-I|AUD/USD|sell|0.649|0.6512|0.643|LPSY retest|supply|Only if a bigger bounce (e.g. a strong jobs report) reaches 0.6475–0.6500: it stalls and a 1H candle closes back down — never sell below 0.6400
-I|NZD/USD|sell|0.534|0.5356|0.5304|LPSY retest|supply|A bounce into 0.5330–0.5350 stalls and a 1H candle closes back down — half size; not 6:15–6:45 PM tonight (Australia jobs)
+I|AUD/USD|sell|0.649|0.6512|0.642|LPSY retest|supply|A bounce into 0.6475–0.6500 stalls and a 1H candle closes back down — not 8:30–9:30 PM Edmonton (BoJ)
+I|AUD/USD|sell|0.6542|0.6565|0.648|LPSY retest|supply|Only if a bigger squeeze reaches 0.6530–0.6555: it stalls and a 1H candle closes back down — never sell below 0.6450
+I|NZD/USD|sell|0.534|0.5356|0.5304|LPSY retest|supply|The bounce stalls in 0.5330–0.5350 and a 1H candle closes back down — half size; not 8:30–9:30 PM Edmonton (BoJ); same as Wednesday's open idea
 I|NZD/USD|sell|0.5392|0.5412|0.534|LPSY retest|supply|Only if a bigger squeeze reaches 0.5385–0.5405: it stalls and a 1H candle closes back down — half size; never sell below 0.5310
 I|XAG/USD|sell|43.2|43.65|42|LPSY retest|supply|Silver stalls in $43.10–43.45 (today's high $43.46) and a 1H candle closes back down — sell near $43.20, half size; not 7:00–8:00 AM (ECB, US claims, Lagarde)
 I|XAG/USD|sell|41.25|41.65|40.4|SOW breakdown|none|Only after a 4H candle closes below $41.30: a weak retest near $41.25 fails — half size; never sell into the $41.30–41.75 floor
 I|GBP/JPY|sell|208|208.4|207|LPSY retest|supply|A bounce into 207.70–208.10 stalls and a 1H candle closes back down — very small size; not 5:45–6:30 AM (BoE) or from 5:15 PM until the BoJ has settled
 I|GBP/JPY|buy|206.45|206.1|207.4|Spring|demand|A quick drop under Wednesday's 206.38 low snaps back and a 1H candle closes back above 206.45 — very small size; skip it if the yen is jumping on the BoJ or int
-I|AUD/JPY|sell|103.85|104.05|103.35|LPSY retest|supply|A bounce into 103.75–103.95 stalls and a 1H candle closes back down — not 6:15–6:45 PM tonight (Australia jobs) or from Thursday 6 PM until the BoJ has settled
-I|AUD/JPY|sell|104.5|104.88|103.6|LPSY retest|supply|Only if a bigger squeeze reaches 104.30–104.80: it stalls and a 1H candle closes back down — never sell below 103.45
+I|AUD/JPY|sell|104.55|104.88|103.75|LPSY retest|supply|A bounce into 104.30–104.80 stalls and a 1H candle closes back down — not from ~8:30 PM until the BoJ and Ueda have settled (~1:30 AM Edmonton)
+I|AUD/JPY|buy|103.55|103.25|104.25|Spring|demand|A dip into 103.40–103.65 (or a quick poke under 103.41) snaps back and a 1H candle closes back up — not from ~8:30 PM until the BoJ and Ueda have settled
 I|EUR/AUD|buy|1.6625|1.659|1.674|LPS retest|demand|A dip into 1.6605–1.6640 holds and a 1H candle closes back up — very small size; not 7:00–8:15 AM today (ECB + Lagarde)
 I|EUR/AUD|buy|1.653|1.649|1.664|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.6495–1.6530: it holds and a 1H candle closes back up — very small size; skip it if price slices through without pausing
-E|2026-12-18T03:00Z|JPY|🇯🇵 Bank of Japan rate decision — hike to 1.50% ~93% priced; the hint on further hikes ma
+E|2026-12-18T03:00Z|JPY|🇯🇵 Bank of Japan rate decision — hike to 1.50% almost fully priced; the hint on further 
