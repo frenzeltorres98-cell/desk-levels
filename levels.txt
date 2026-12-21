@@ -1,4 +1,4 @@
-H|2026-12-20T20:00Z|desk Sun Dec 20 2:00 PM
+H|2026-12-20T23:37Z|desk Sun Dec 20 5:37 PM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -31,6 +31,6 @@ I|AUD/JPY|sell|104.9|105.15|104.22|Upthrust / UTAD|supply|A pop above 104.95 fal
 I|AUD/JPY|buy|103.55|103.28|104.6|Spring|demand|A drop into 103.40–103.65 snaps back with a 1H close above 103.65
 I|EUR/AUD|buy|1.644|1.64|1.6545|Spring|demand|Demo only: a drop into 1.6412–1.6456 snaps back above 1.6456 with a 1H close — not 7:15–7:45 AM Wed
 I|EUR/AUD|sell|1.6395|1.6435|1.6312|SOW breakdown|none|Demo only, after a 4H close below 1.6400: a weak retest stalls under 1.6412
-E|2026-12-23T13:30Z|USD|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP and durable 
-E|2026-12-23T13:30Z|XAU|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP and durable 
-E|2026-12-23T13:30Z|XAG|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP and durable 
+E|2026-12-23T13:30Z|USD|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP and durable
+E|2026-12-23T13:30Z|XAU|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP and durable
+E|2026-12-23T13:30Z|XAG|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP and durable
