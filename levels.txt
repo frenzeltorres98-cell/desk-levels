@@ -1,4 +1,4 @@
-H|2026-12-21T07:40Z|desk Mon Dec 21 1:40 AM
+H|2026-12-21T12:45Z|desk Mon Dec 21 6:45 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -10,15 +10,15 @@ W|XAG/USD|overlap,london|
 W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
-I|USD/CAD|buy|1.4418|1.4392|1.4485|LPS retest|demand|A dip into 1.4395–1.4420 holds and a 1H candle closes back up — not 7:15–7:45 AM Wed, Mon–Wed only
-I|USD/CAD|buy|1.436|1.4325|1.4485|Re-accumulation LPS|demand|Only if a deeper dip reaches 1.4335–1.4365: it holds and a 1H candle closes back up — skip it if price slices through
+I|USD/CAD|buy|1.4405|1.438|1.4485|LPS retest|demand|A dip holds above Sunday's 1.4387 low and a 1H candle closes back above 1.4420 — not 7:15–7:45 AM Wed, Mon–Wed only
+I|USD/CAD|buy|1.436|1.4315|1.4485|Re-accumulation LPS|demand|Only after a 4H close under 1.4385: a dip into 1.4335–1.4365 holds and a 1H candle closes back up — skip it if price slices through
 I|EUR/USD|sell|1.0738|1.0765|1.063|Re-distribution LPSY|supply|A bounce into 1.0725–1.0750 stalls and a 1H candle closes back under 1.0725 — not 7:15–7:45 AM Wed, Mon–Wed only
 I|EUR/USD|sell|1.0788|1.0815|1.068|Re-distribution LPSY|supply|Only if the bounce reaches 1.0770–1.0805: it stalls and a 1H candle closes back under 1.0770
 I|USD/JPY|buy|160.75|160.45|161.9|Spring|demand|A drop into 160.60–160.95 snaps back above 161.00 with a 1H close — not 7:15–7:45 AM Wed, Mon–Wed only
 I|USD/JPY|sell|162.1|162.42|161.05|LPSY retest|supply|A push into 162.00–162.30 stalls and a 1H candle closes back under 162.00 — never chase above 162.30
 I|GBP/USD|sell|1.2815|1.284|1.2735|LPSY retest|supply|A bounce into 1.2800–1.2825 stalls and a 1H candle closes back under 1.2800 — not Tue 12:45–1:15 AM or Wed 7:15–7:45 AM
 I|GBP/USD|sell|1.2862|1.2895|1.2735|Re-distribution LPSY|supply|Only if the bounce reaches 1.2845–1.2880: it stalls and a 1H candle closes back under 1.2845
-I|XAU/USD|sell|3710|3733|3660|LPSY retest|supply|A bounce into $3,698–3,722 stalls and a 1H candle closes back under $3,698 — not 7:15–7:45 AM Wed, Mon–Wed only
+I|XAU/USD|sell|3696|3720|3643|LPSY retest|supply|A bounce into $3,680–3,712 stalls and a 1H candle closes back under $3,680 — not 7:15–7:45 AM Wed, Mon–Wed only
 I|XAU/USD|sell|3760|3785|3660|Upthrust / UTAD|supply|Only if it pops above $3,750 into $3,740–3,767 and a 1H candle closes back under $3,740
 I|AUD/USD|sell|0.6497|0.6518|0.6447|LPSY retest|supply|A push into 0.6490–0.6505 stalls and a 1H candle closes back under 0.6490 — not 7:15–7:45 AM Wed, Mon–Wed only
 I|AUD/USD|sell|0.6542|0.6565|0.648|LPSY retest|supply|Only if it reaches 0.6530–0.6555: it stalls and a 1H candle closes back under 0.6530
