@@ -1,4 +1,4 @@
-H|2026-12-21T12:45Z|desk Mon Dec 21 6:45 AM
+H|2026-12-21T23:49Z|desk Mon Dec 21 5:49 PM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -14,21 +14,21 @@ I|USD/CAD|buy|1.4405|1.438|1.4485|LPS retest|demand|A dip holds above Sunday's 1
 I|USD/CAD|buy|1.436|1.4315|1.4485|Re-accumulation LPS|demand|Only after a 4H close under 1.4385: a dip into 1.4335–1.4365 holds and a 1H candle closes back up — skip it if price slices through
 I|EUR/USD|sell|1.0738|1.0765|1.063|Re-distribution LPSY|supply|A bounce into 1.0725–1.0750 stalls and a 1H candle closes back under 1.0725 — not 7:15–7:45 AM Wed, Mon–Wed only
 I|EUR/USD|sell|1.0788|1.0815|1.068|Re-distribution LPSY|supply|Only if the bounce reaches 1.0770–1.0805: it stalls and a 1H candle closes back under 1.0770
-I|USD/JPY|buy|160.75|160.45|161.9|Spring|demand|A drop into 160.60–160.95 snaps back above 161.00 with a 1H close — not 7:15–7:45 AM Wed, Mon–Wed only
+I|USD/JPY|buy|160.75|160.45|161.9|Spring|demand|A drop into 160.60–160.95 snaps back above 161.00 with a 1H close — not 7:15–7:45 AM Wed, Tue–Wed only
 I|USD/JPY|sell|162.1|162.42|161.05|LPSY retest|supply|A push into 162.00–162.30 stalls and a 1H candle closes back under 162.00 — never chase above 162.30
 I|GBP/USD|sell|1.2815|1.284|1.2735|LPSY retest|supply|A bounce into 1.2800–1.2825 stalls and a 1H candle closes back under 1.2800 — not Tue 12:45–1:15 AM or Wed 7:15–7:45 AM
 I|GBP/USD|sell|1.2862|1.2895|1.2735|Re-distribution LPSY|supply|Only if the bounce reaches 1.2845–1.2880: it stalls and a 1H candle closes back under 1.2845
 I|XAU/USD|sell|3696|3720|3643|LPSY retest|supply|A bounce into $3,680–3,712 stalls and a 1H candle closes back under $3,680 — not 7:15–7:45 AM Wed, Mon–Wed only
 I|XAU/USD|sell|3760|3785|3660|Upthrust / UTAD|supply|Only if it pops above $3,750 into $3,740–3,767 and a 1H candle closes back under $3,740
-I|AUD/USD|sell|0.6497|0.6518|0.6447|LPSY retest|supply|A push into 0.6490–0.6505 stalls and a 1H candle closes back under 0.6490 — not 7:15–7:45 AM Wed, Mon–Wed only
-I|AUD/USD|sell|0.6542|0.6565|0.648|LPSY retest|supply|Only if it reaches 0.6530–0.6555: it stalls and a 1H candle closes back under 0.6530
-I|NZD/USD|sell|0.54|0.542|0.5345|Re-distribution LPSY|supply|A bounce into 0.5395–0.5410 stalls and a 1H candle closes back under 0.5395 — not 7:15–7:45 AM Wed, Mon–Wed only
+I|AUD/USD|sell|0.6497|0.6518|0.6447|LPSY retest|supply|A stall inside 0.6490–0.6505 and a 1H candle closes back under 0.6490 — not during the 6:30 PM RBA minutes spike, not 7:15–7:45 AM Wed
+I|AUD/USD|sell|0.6542|0.6565|0.648|LPSY retest|supply|Only after a 4H close above 0.6518: it reaches 0.6530–0.6555, stalls, and a 1H candle closes back under 0.6530
+I|NZD/USD|sell|0.54|0.542|0.5345|Re-distribution LPSY|supply|A bounce into 0.5395–0.5410 stalls and a 1H candle closes back under 0.5395 — small size, not 7:15–7:45 AM Wed, Tue–Wed only
 I|XAG/USD|sell|43.85|44.3|42.6|Upthrust / UTAD|supply|A pop into $43.40–43.95 (or just above) falls back and a 1H candle closes under $43.40 — not 7:15–7:45 AM Wed
 I|XAG/USD|sell|41.25|41.65|40.4|SOW breakdown|none|Only after a 4H close below $41.30: a weak retest stalls under $41.65
 I|GBP/JPY|sell|207|207.35|205.6|LPSY retest|supply|A bounce into 206.85–207.25 stalls and a 1H candle closes back under 206.85 — not Tue 12:45–1:15 AM or Wed 7:15–7:45 AM
 I|GBP/JPY|sell|207.95|208.3|206.95|Re-distribution LPSY|supply|Only if the bounce reaches 207.70–208.20: it stalls and a 1H candle closes back under 207.70
-I|AUD/JPY|sell|104.9|105.15|104.22|Upthrust / UTAD|supply|A pop above 104.95 falls back and a 1H candle closes under 104.95 — not 7:15–7:45 AM Wed, Mon–Wed only
-I|AUD/JPY|buy|103.55|103.28|104.6|Spring|demand|A drop into 103.40–103.65 snaps back with a 1H close above 103.65
+I|AUD/JPY|sell|104.9|105.15|104.22|Upthrust / UTAD|supply|The pop above 104.95 fails and a 1H candle closes back under 104.95 — no sell while it holds above; not 7:15–7:45 AM Wed
+I|AUD/JPY|buy|104.05|103.8|104.62|Spring|demand|A drop into 103.95–104.20 snaps back with a 1H close above 104.20 — small size, Tue–Wed only
 I|EUR/AUD|buy|1.644|1.64|1.6545|Spring|demand|Demo only: a drop into 1.6412–1.6456 snaps back above 1.6456 with a 1H close — not 7:15–7:45 AM Wed
 I|EUR/AUD|sell|1.6395|1.6435|1.6312|SOW breakdown|none|Demo only, after a 4H close below 1.6400: a weak retest stalls under 1.6412
 E|2026-12-23T13:30Z|USD|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP and durable
