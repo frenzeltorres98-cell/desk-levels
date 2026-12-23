@@ -30,6 +30,3 @@ I|AUD/JPY|buy|104.8|104.58|105.3|LPS retest|demand|A dip into 104.70–104.95 ho
 I|AUD/JPY|sell|105.55|105.8|104.98|Upthrust / UTAD|supply|A pop into 105.35–105.75 fails and a 1H candle closes back under 105.35 — no sell while it holds above
 I|EUR/AUD|buy|1.644|1.64|1.6545|Spring|demand|Demo only: a drop into 1.6412–1.6456 snaps back above 1.6456 with a 1H close — not 7:15–7:45 AM Wed
 I|EUR/AUD|sell|1.6395|1.6435|1.6312|SOW breakdown|none|Demo only, after a 4H close below 1.6400: a weak retest stalls under 1.6412
-E|2026-12-23T13:30Z|USD|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP, durable goo
-E|2026-12-23T13:30Z|XAU|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP, durable goo
-E|2026-12-23T13:30Z|XAG|🇺🇸 US PCE inflation (Nov) — core +0.2% m/m, 3.3% y/y expected; + final Q3 GDP, durable goo
