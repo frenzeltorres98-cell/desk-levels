@@ -1,4 +1,4 @@
-H|2026-12-23T23:50Z|desk Wed Dec 23 5:50 PM
+H|2026-12-24T07:40Z|desk Thu Dec 24 1:40 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -12,11 +12,11 @@ W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
 I|USD/CAD|buy|1.432|1.429|1.4385|Spring|demand|A quick drop under 1.4330 toward 1.4300 snaps back and a 1H candle closes back above 1.4320 — not 7:15–7:45 AM; nothing after Thursday morning
 I|USD/CAD|buy|1.4405|1.438|1.4485|LPS retest|none|Only after a 4H close back above 1.4420: a calm dip holds above 1.4395 and a 1H candle closes back up
-I|EUR/USD|sell|1.0738|1.0765|1.063|Re-distribution LPSY|supply|A bounce into 1.0725–1.0750 stalls and a 1H candle closes back under 1.0725 — not 7:15–7:45 AM Wed; nothing after Thu morning
+I|EUR/USD|sell|1.0738|1.0765|1.063|Re-distribution LPSY|supply|A bounce into 1.0725–1.0750 stalls and a 1H candle closes back under 1.0725 — thin Christmas Eve: none after Thursday morning, none Friday
 I|EUR/USD|sell|1.0788|1.0815|1.068|Re-distribution LPSY|supply|Only if the bounce reaches 1.0770–1.0805: it stalls and a 1H candle closes back under 1.0770
 I|USD/JPY|buy|160.75|160.45|161.9|Spring|demand|A drop into 160.60–160.95 snaps back above 161.00 with a 1H close — small size; nothing after Thursday morning
 I|USD/JPY|sell|162.1|162.42|161.05|LPSY retest|supply|A push into 162.00–162.30 stalls and a 1H candle closes back under 162.00 — not 9:15–9:45 PM Edmonton (Ueda); never chase above 162.30
-I|GBP/USD|sell|1.2806|1.2838|1.2735|LPSY retest|supply|A bounce into 1.2800–1.2825 stalls and a 1H candle closes back under 1.2800 — not 7:15–7:45 AM Wed; nothing after Thu morning
+I|GBP/USD|sell|1.2806|1.2838|1.2735|LPSY retest|supply|A bounce into 1.2800–1.2825 stalls and a 1H candle closes back under 1.2800 — thin Christmas Eve: none after Thursday morning, none Friday
 I|GBP/USD|sell|1.2862|1.2895|1.2735|Re-distribution LPSY|supply|Only if the bounce reaches 1.2845–1.2880: it stalls and a 1H candle closes back under 1.2845
 I|XAU/USD|sell|3622|3645|3535|SOW breakdown|supply|A bounce back into $3,612–3,640 stalls and a 1H candle closes back under $3,622 — not 7:15–7:45 AM Wed, Tue–Wed only
 I|XAU/USD|sell|3680|3705|3605|LPSY retest|supply|Only if a bigger bounce reaches $3,665–3,700 and a 1H candle closes back under $3,680
@@ -24,9 +24,9 @@ I|AUD/USD|sell|0.6542|0.6565|0.648|LPSY retest|supply|A push into 0.6530–0.655
 I|NZD/USD|sell|0.54|0.542|0.5345|Re-distribution LPSY|supply|A bounce into 0.5395–0.5410 stalls and a 1H candle closes back under 0.5395 — small size; nothing after Thursday morning
 I|XAG/USD|sell|41.55|41.95|40.35|SOW breakdown|supply|A weak bounce back into $41.30–41.80 stalls and a 1H candle closes back under $41.55 — not 7:15–7:45 AM Wed, Tue–Wed only
 I|XAG/USD|sell|42.6|43.05|41.45|LPSY retest|supply|Only if a bigger bounce reaches $42.40–42.75 and a 1H candle closes back under $42.60
-I|GBP/JPY|sell|207|207.35|205.6|LPSY retest|supply|A bounce into 206.85–207.25 stalls and a 1H candle closes back under 206.85 — not 7:15–7:45 AM Wed; nothing after Thu morning
+I|GBP/JPY|sell|207|207.35|205.6|LPSY retest|supply|A bounce into 206.85–207.25 stalls and a 1H candle closes back under 206.85 — thin Christmas Eve: none after Thursday morning, none Friday
 I|GBP/JPY|sell|207.95|208.3|206.95|Re-distribution LPSY|supply|Only if the bounce reaches 207.70–208.20: it stalls and a 1H candle closes back under 207.70
 I|AUD/JPY|buy|104.8|104.58|105.3|LPS retest|demand|A dip into 104.70–104.95 holds and a 1H candle closes back above 104.95 — small size, not 9:15–9:45 PM Edmonton (Ueda)
 I|AUD/JPY|sell|105.55|105.8|104.98|Upthrust / UTAD|supply|A pop into 105.35–105.75 fails and a 1H candle closes back under 105.35 — no sell while it holds above
-I|EUR/AUD|buy|1.644|1.64|1.6545|Spring|demand|Demo only: a drop into 1.6412–1.6456 snaps back above 1.6456 with a 1H close — not 7:15–7:45 AM Wed
-I|EUR/AUD|sell|1.6395|1.6435|1.6312|SOW breakdown|none|Demo only, after a 4H close below 1.6400: a weak retest stalls under 1.6412
+I|EUR/AUD|sell|1.6395|1.6435|1.6312|SOW breakdown|none|Demo only: the 4H close under 1.6400 is in — sell a push back through 1.6395 (may already have filled on the 1.6380 dip); none after Thursday morning
+I|EUR/AUD|sell|1.643|1.6462|1.6315|Re-distribution LPSY|supply|Demo only: a weak bounce into 1.6420–1.6450 stalls and a 1H candle closes back under 1.6420
