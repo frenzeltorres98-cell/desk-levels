@@ -1,4 +1,4 @@
-H|2026-12-28T07:49Z|desk Mon Dec 28 1:49 AM
+H|2026-12-28T12:38Z|desk Mon Dec 28 6:38 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -18,10 +18,11 @@ I|USD/JPY|buy|160.8|160.45|161.85|Spring|demand|A drop into 160.60–160.95 snap
 I|USD/JPY|sell|162.1|162.42|161.05|LPSY retest|supply|A push into 162.00–162.30 stalls and a 1H candle closes back under 162.00 — never chase above 162.30
 I|GBP/USD|sell|1.281|1.284|1.274|LPSY retest|supply|Upper wicks in 1.2800–1.2825, then a 1H candle closes back under 1.2800 — half size today (London shut)
 I|GBP/USD|sell|1.2862|1.2895|1.2735|Re-distribution LPSY|supply|Only if the bounce reaches 1.2845–1.2880: it stalls and a 1H candle closes back under 1.2845
-I|XAU/USD|sell|3692|3715|3630|LPSY retest|supply|A pop into $3,675–3,710 stalls and a 1H candle closes back under $3,690 — small size; not near the FOMC minutes
+I|XAU/USD|sell|3628|3645|3590|LPSY retest|supply|A pop into $3,610–3,636 stalls and a 1H candle closes back under $3,628 — small size; not near the FOMC minutes
+I|XAU/USD|sell|3558|3585|3503|SOW breakdown|none|Only after a 4H close below $3,565: a weak retest toward $3,558 fails and a 1H candle closes back down — small size
 I|AUD/USD|sell|0.6552|0.6575|0.6505|Upthrust / UTAD|supply|A pop above 0.6555 fails and a 1H candle closes back under 0.6550 — small size; not around China's PMIs
 I|NZD/USD|sell|0.54|0.542|0.5345|Re-distribution LPSY|supply|A bounce into 0.5395–0.5410 stalls and a 1H candle closes back under 0.5395 — filled Dec 24; if you missed it, don't chase
-I|XAG/USD|sell|43.1|43.4|42.35|Upthrust / UTAD|supply|A pop into $42.95–43.25 fails and a 1H candle closes back under $43.10 — small size; not near the FOMC minutes
+I|XAG/USD|sell|42.05|42.35|40.85|LPSY retest|supply|A bounce into $41.85–42.15 stalls and a 1H candle closes back under $41.95 — small size; not near the FOMC minutes
 I|GBP/JPY|sell|207.95|208.3|206.95|Re-distribution LPSY|supply|Only if a bounce reaches 207.70–208.20: it stalls and a 1H candle closes back under 207.70 — demo or very small
 I|AUD/JPY|buy|104.85|104.6|105.45|Re-accumulation LPS|demand|A dip into 104.70–104.95 holds and a 1H candle closes back above 104.95 — small size
 I|EUR/AUD|buy|1.644|1.64|1.654|Re-accumulation LPS|demand|Demo only: a dip into 1.6412–1.6456 holds and a 1H candle closes back above 1.6456
