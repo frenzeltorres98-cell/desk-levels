@@ -26,6 +26,6 @@ I|GBP/JPY|sell|207.95|208.3|206.95|Re-distribution LPSY|supply|Only if a bounce 
 I|AUD/JPY|buy|104.85|104.6|105.45|Re-accumulation LPS|demand|A dip into 104.70–104.95 holds and a 1H candle closes back above 104.95 — small size
 I|EUR/AUD|sell|1.6395|1.6435|1.6312|SOW breakdown|none|Demo only: already filled Dec 24 (open call) — if flat, sell only a fresh push back down through 1.6395 after a stall under 1.6420
 I|EUR/AUD|sell|1.643|1.6462|1.6315|Re-distribution LPSY|supply|Demo only: the bounce into 1.6420–1.6450 stalls and a 1H candle closes back under 1.6420
-E|2026-12-30T19:00Z|USD|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, g
-E|2026-12-30T19:00Z|XAU|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, g
-E|2026-12-30T19:00Z|XAG|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, g
+E|2026-12-30T19:00Z|USD|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, gol
+E|2026-12-30T19:00Z|XAU|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, gol
+E|2026-12-30T19:00Z|XAG|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, gol
