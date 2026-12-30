@@ -22,6 +22,3 @@ I|XAG/USD|sell|41.85|42.2|40.85|LPSY retest|supply|A bounce into $41.50–42.15 
 I|GBP/JPY|sell|207.9|208.55|206.3|LPSY retest|supply|Only after a bounce into 207.70–208.20 stalls (upper wicks, then a 1H close back under 207.70): sell a pop back toward 207.90 — demo or very small
 I|AUD/JPY|buy|105.6|105.3|106.25|Re-accumulation LPS|demand|A calm dip into 105.50–105.80 holds and a 1H candle closes back above 105.80 — filled Tuesday on the dip to 105.56; if you missed it, wait for that 1H close; sm
 I|EUR/AUD|sell|1.6435|1.6485|1.6315|Re-distribution LPSY|supply|Demo only: a bounce into 1.6412–1.6456 stalls and a 1H candle closes back under 1.6412
-E|2026-12-30T19:00Z|USD|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, gol
-E|2026-12-30T19:00Z|XAU|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, gol
-E|2026-12-30T19:00Z|XAG|🇺🇸 FOMC minutes (December meeting) — how many more hikes in 2027? Hawkish = dollar up, gol
