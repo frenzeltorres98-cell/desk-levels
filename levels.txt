@@ -1,4 +1,4 @@
-H|2026-12-30T23:50Z|desk Wed Dec 30 5:50 PM
+H|2026-12-31T07:36Z|desk Thu Dec 31 1:36 AM
 W|USD/CAD|overlap|
 W|EUR/USD|london,overlap|
 W|USD/JPY|tokyo,overlap|
@@ -11,13 +11,13 @@ W|GBP/JPY|london,overlap|
 W|AUD/JPY|tokyo,overlap|
 W|EUR/AUD|london,overlap|
 I|USD/CAD|buy|1.441|1.438|1.4485|LPS retest|demand|A calm dip back into 1.4390–1.4420 holds and a 1H candle closes back up above 1.4410 — half size; not near the FOMC minutes
-I|EUR/USD|sell|1.066|1.0685|1.0607|Re-distribution LPSY|supply|Only on a bounce into 1.0655–1.0675 that stalls (upper wicks) and a 1H candle closes back under 1.0655 — half size
+I|EUR/USD|sell|1.0628|1.0648|1.0552|Re-distribution LPSY|supply|Only on a bounce into 1.0620–1.0640 that stalls (upper wicks) and a 1H candle closes back under 1.0620 — demo or half size; before London's early close
 I|USD/JPY|buy|162.2|161.92|162.85|LPS retest|demand|Filled Wednesday on the dip to 162.05 — manage it (stop 161.92, target 162.85); if you missed it, no new entry while Japan is shut; never buy above 162.90
-I|GBP/USD|sell|1.2695|1.2716|1.265|SOW breakdown|none|Only if a 4H candle closes below 1.2695 (the floor breaks): sell a weak retest back up toward 1.2695 that fails (1H candle closes back down) — half size
+I|GBP/USD|sell|1.2725|1.2748|1.2648|Re-distribution LPSY|supply|Only on a bounce back into 1.2710–1.2740 that stalls (upper wicks) and a 1H candle closes back under 1.2710 — demo or half size; before London's early close
 I|XAU/USD|sell|3558|3585|3503|SOW breakdown|supply|The floor already broke (4H closes under $3,565): a weak bounce back into $3,555–3,585 stalls and a 1H candle closes back under $3,558 — small size; not near th
-I|AUD/USD|buy|0.648|0.646|0.6525|Spring|demand|Filled Wednesday on the drop to 0.6466 (approx.) — it needs a snap-back: a 1H close back above 0.6480; out on a 4H close under 0.6460; if you missed it, no new 
+I|AUD/USD|buy|0.648|0.646|0.6525|Spring|demand|Filled Wednesday on the drop to 0.6466 (approx.) — it needs a snap-back: a 1H close back above 0.6480; out on a 4H close under 0.6460; if you missed it, no new
 I|NZD/USD|sell|0.5385|0.5413|0.5325|Re-distribution LPSY|supply|Only after a bounce into 0.5370–0.5410 stalls and a 1H candle closes back under 0.5385 — small size; not around China's PMIs; don't sell down at 0.5345
 I|XAG/USD|sell|41.85|42.2|40.85|LPSY retest|supply|A bounce into $41.50–42.15 stalls and a 1H candle closes back under $41.85 — small size or demo; not near the FOMC minutes
-I|GBP/JPY|sell|207.9|208.55|206.3|LPSY retest|supply|Only after a bounce into 207.70–208.20 stalls (upper wicks, then a 1H close back under 207.70): sell a pop back toward 207.90 — demo or very small
+I|GBP/JPY|sell|206.9|207.4|205.6|LPSY retest|supply|Only after a bounce into 206.90–207.30 stalls (upper wicks, then a 1H close back under 206.90) — demo or very small
 I|AUD/JPY|sell|105.62|105.9|105|Re-distribution LPSY|supply|Only after a bounce into 105.50–105.85 stalls and a 1H candle closes back under 105.62 — small size or demo; not around China's PMIs; no trade on a sudden yen s
-I|EUR/AUD|sell|1.6435|1.6485|1.6315|Re-distribution LPSY|supply|Demo only: a bounce into 1.6412–1.6456 stalls and a 1H candle closes back under 1.6412
+I|EUR/AUD|sell|1.6365|1.6395|1.6255|Re-distribution LPSY|supply|Demo only: a bounce into 1.6355–1.6380 stalls and a 1H candle closes back under 1.6355
